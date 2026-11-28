@@ -6,7 +6,7 @@
    Comquat colours: kumquat #FF8A1F, leaf #1F6B45, ink #17191C.
    To switch it off everywhere: set CPFREE_ON to false below. */
 (function () {
-  var CPFREE_ON = true;
+  var CPFREE_ON = false;
   var KEY = "cpFreeBannerClosed";
   var DAYS = 30;
   if (!CPFREE_ON) return;
