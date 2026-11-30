@@ -9,9 +9,9 @@
 /dispatch-spend-it-local.html /dispatch-your-levy-their-town 301
 /resources / 301
 /resources.html / 301
-# Recruiter landing page now lives on the Comquat site (28 Nov 2026).
-/comquat-recruiters https://comquat-talent.com/ 301
-/comquat-recruiters.html https://comquat-talent.com/ 301
-# Comquat for Job Seekers landing page now lives on the Comquat site (28 Nov 2026).
-/comquat https://comquat-talent.com/job-seekers 301
-/comquat.html https://comquat-talent.com/job-seekers 301
+# Recruiter landing page lives on its own site during the invite-only trial (30 Nov 2026).
+/comquat-recruiters https://recruiters.the-common-people.com/ 301
+/comquat-recruiters.html https://recruiters.the-common-people.com/ 301
+# Comquat for Job Seekers lives on the Comquat site (home page since 30 Nov 2026).
+/comquat https://comquat-talent.com/ 301
+/comquat.html https://comquat-talent.com/ 301
