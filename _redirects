@@ -15,3 +15,5 @@
 # Comquat for Job Seekers lives on the Comquat site (home page since 30 Nov 2026).
 /comquat https://comquat-talent.com/ 301
 /comquat.html https://comquat-talent.com/ 301
+# Security contact file (RFC 9116). The host skips dot-folders, so it's served from the top level.
+/.well-known/security.txt /security.txt 200
