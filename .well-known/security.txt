@@ -1,0 +1,6 @@
+# How to report a security problem with Comquat or The Com'mon People.
+# Please email us privately first and give us a fair chance to fix it.
+Contact: mailto:privacy@the-common-people.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://the-common-people.com/.well-known/security.txt

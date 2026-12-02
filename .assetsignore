@@ -3,3 +3,4 @@ _action-plan
 *.zip
 *.csv
 node_modules
+.github

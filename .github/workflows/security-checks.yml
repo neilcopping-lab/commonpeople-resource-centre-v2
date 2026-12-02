@@ -1,0 +1,24 @@
+# Weekly security checks (added 2 Dec 2026).
+# Runs every Monday at 06:00 UTC, after every change to main, and on demand
+# (Actions > Weekly security checks > Run workflow). If a check fails, GitHub
+# emails the account owner, so a red cross means something needs looking at.
+name: Weekly security checks
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  secrets:
+    name: No passwords or keys in the code
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
