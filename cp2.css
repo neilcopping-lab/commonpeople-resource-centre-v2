@@ -617,3 +617,6 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
 /* Nov 2026: the two Comquat menu items (Job Seekers, Recruiters) are longer than the three they replaced,
    so the laptop menu is a touch tighter to keep it on one line. */
 @media (min-width:1121px){.nav .row>.links{gap:8px 12px;font-size:13px;letter-spacing:.015em}}
+
+/* Comquat for BD Teams (5 Dec 2026): on narrow laptops it waits in the burger menu, so the row still fits. */
+@media (min-width:921px) and (max-width:1150px){.nav .cq-bd{display:none}}
