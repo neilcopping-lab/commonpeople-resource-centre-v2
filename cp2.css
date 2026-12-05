@@ -618,5 +618,14 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
    so the laptop menu is a touch tighter to keep it on one line. */
 @media (min-width:1121px){.nav .row>.links{gap:8px 12px;font-size:13px;letter-spacing:.015em}}
 
-/* Comquat for BD Teams (5 Dec 2026): on narrow laptops it waits in the burger menu, so the row still fits. */
-@media (min-width:921px) and (max-width:1150px){.nav .cq-bd{display:none}}
+
+/* Comquat Engines on the home page (Neil, 5 Dec 2026): what Comquat is, for each of the three audiences. */
+.cqe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+@media (max-width:900px){.cqe-grid{grid-template-columns:1fr}}
+.cqe-card{background:#fff;border-radius:18px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;border:1px solid #F1DFC6;box-shadow:0 18px 40px -30px rgba(23,25,28,.45)}
+.cqe-card .cqe-tag{align-self:flex-start;font:700 12px/1 var(--label);letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+.cqe-card h3{margin:4px 0 0;font-size:24px}
+.cqe-card p{margin:0;font-size:16px;line-height:1.5}
+.cqe-card ul{margin:2px 0 0;padding-left:18px;font-size:15.5px;line-height:1.5}
+.cqe-card .cqe-price{font-weight:700;margin-top:auto;padding-top:6px}
+.cqe-card .btn{align-self:flex-start}
