@@ -629,3 +629,13 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
 .cqe-card ul{margin:2px 0 0;padding-left:18px;font-size:15.5px;line-height:1.5}
 .cqe-card .cqe-price{font-weight:700;margin-top:auto;padding-top:6px}
 .cqe-card .btn{align-self:flex-start}
+.cqe-cmp{background:#FFF8EE;border:1px solid #F4D9B5;border-radius:12px;padding:12px 14px;margin-top:6px}
+.cqe-cmp-h{display:block;font:700 11.5px/1 var(--label);letter-spacing:.08em;text-transform:uppercase;color:#A64B12;margin-bottom:8px}
+.cqe-cmp ul{list-style:none;margin:0;padding:0}
+.cqe-cmp li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:7px 0;border-top:1px dashed #EBCFA8;font-size:14.5px;line-height:1.35}
+.cqe-cmp li:first-child{border-top:0;padding-top:0}
+.cqe-cmp .f{font-weight:600}
+.cqe-cmp .us{font-weight:800;color:#17191C;text-align:right;white-space:nowrap}
+.cqe-cmp .them{grid-column:1/-1;color:#5A5F66;font-size:13.5px}
+.cqe-cmp a{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:#A64B12}
+.cqe-note{margin:16px 0 0;font-size:13px;line-height:1.5;color:#5A5F66}
