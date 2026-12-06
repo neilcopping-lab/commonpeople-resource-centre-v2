@@ -6,7 +6,7 @@ We believe two good applications beat fifty, job adverts should describe the act
 
 ## The Dispatches (opinion and research)
 
-- [AI CVs: The Honest, Brutal, Slightly Awkward Truth](https://the-common-people.com/dispatch-ai-cvs): 81% of people use AI in their job search. 62% of employers reject AI CVs. The EU AI Act hiring rules land in December 2027. Here is what you actually need to know.
+- [AI CVs: The Honest, Brutal, Slightly Awkward Truth](https://the-common-people.com/dispatch-ai-cvs): 81% of people use AI in their job search. 62% of employers reject AI CVs. The EU AI Act hiring rules land in December 2027. Here is what you need to know.
 - [The Apprenticeship Paradox](https://the-common-people.com/dispatch-apprenticeship-paradox): Britain has the best answer to its skills crisis on the table, so why won't business pick it up? A fully sourced look at apprenticeships in 2026.
 - [How to Embed Apprenticeships Into Your HR Strategy](https://the-common-people.com/dispatch-embed-apprenticeships): A practical guide for HR leaders on making apprenticeships core to your workforce: the four barriers, how to beat each one, and the business case.
 - [The EU AI Act: What UK Businesses and Recruiters Need to Know](https://the-common-people.com/dispatch-eu-ai-act): The EU AI Act is live. UK firms are in scope. Most modern hiring tech is classified as high-risk. Here is what it means, who it catches and what to do now.
@@ -53,6 +53,9 @@ We believe two good applications beat fifty, job adverts should describe the act
 ## Free tools and more
 
 - [Comquat for Job Seekers: free tools to get you hired](https://comquat-talent.com/): Beyond the Obvious, Interview Prep, CV Rewrite, the CV Builder and the pitch video, all free with one account.
+- [Comquat compared with paid CV and interview tools](https://comquat-talent.com/compare): Comquat's free tools side by side with LiveCareer, Resume.io, Kickresume, Big Interview and Final Round AI, with prices from each company's own page.
+- [Comquat for Recruiters compared](https://recruiters.the-common-people.com/compare): the recruiter CRM and engines side by side with Bullhorn, Firefish, Recruit CRM, Spark Hire, Hirevire, Willo, Metaview and StaffingLeads.
+- [Comquat for BD Teams compared](https://comquatsales.com/compare): the BD CRM side by side with HubSpot Sales Hub Professional, Pipedrive Growth and Capsule Growth.
 - [Beyond the Obvious](https://cv.the-common-people.com/options.html): A free tool for anyone unsure what's next. It suggests real careers that may fit how you work, what you value and the life you've lived, including roles people don't often think of, then builds a CV for the ones you like.
 - [Comquat for Recruiters (coming soon)](https://comquat-talent.com/): Three apps for recruiters, coming soon: Comquat for Recruiters, the Opportunity Engine and Comquat CRM.
 - [Comquat Interview Prep](https://comquat-talent.com/interview-prep): Paste your CV and the job description. Get back a personalised interview prep report: real company research, a tailored pitch, sharp questions. Free.
@@ -70,7 +73,7 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [Field Guides | The Com'mon People](https://the-common-people.com/guides): Free, practical field guides for jobseekers: CVs, video intros, LinkedIn, interview prep and the EVP field guide.
 - [Our policies | The Com'mon People](https://the-common-people.com/policies): Every policy for The Com'mon People and Comquat in one place: AI, privacy, safeguarding, terms, accessibility and recruiters.
 - [Our AI promise | The Com'mon People](https://the-common-people.com/ai-promise): How Comquat uses AI: you choose how much, a human checks everything before it goes anywhere, and what AI never does.
-- [Privacy & Data Notice | The Com'mon People](https://the-common-people.com/privacy): How The Com'mon People collects, uses and protects your data: newsletter signups, Comquat (our Interview Prep and CV Rewrite apps), coaching bookings and payments.
+- [Privacy & Data Notice | The Com'mon People](https://the-common-people.com/privacy): How The Com'mon People collects, uses and protects your data: newsletter signups, Comquat (our Interview Prep and CV Rewrite apps), coaching and payments.
 - [Accessibility | The Com'mon People](https://the-common-people.com/accessibility): How accessible The Com'mon People and Comquat are, what we know isn't right yet, and how to tell us if something doesn't work for you.
 - [Safeguarding policy | The Com'mon People](https://the-common-people.com/safeguarding-policy): How Comquat keeps children and young people safe, who our safeguarding lead is, and what we do when a concern reaches us.
 - [Keeping young people's data safe | The Com'mon People](https://the-common-people.com/dpia-summary): A plain-English summary of Comquat's data protection impact assessment: the risks for young people, what we do about them, and what we never collect.
