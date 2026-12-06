@@ -1,12 +1,17 @@
 # Security headers for every page. Cloudflare Pages reads this file automatically.
 # These tell browsers (and the security scanners that firewalls use) that the site
 # is locked down: secure connections only, no sneaky file types, no framing by other sites.
+# The content policy (security check, 6 Dec 2026) also blocks plugins, changes to
+# the base address, and forms posting to other sites. It doesn't list script
+# sources: the pages carry their own small scripts, and a list would block any
+# page edited later until the list was updated too.
 /*
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=()
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
 
 /videos/*
   Access-Control-Allow-Origin: *
