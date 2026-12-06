@@ -6,7 +6,7 @@ We believe two good applications beat fifty, job adverts should describe the act
 
 ## The Dispatches (opinion and research)
 
-- [AI CVs: The Honest, Brutal, Slightly Awkward Truth](https://the-common-people.com/dispatch-ai-cvs): 81% of people use AI in their job search. 62% of employers reject AI CVs. The EU AI Act enforcement deadline is now. Here is what you actually need to know.
+- [AI CVs: The Honest, Brutal, Slightly Awkward Truth](https://the-common-people.com/dispatch-ai-cvs): 81% of people use AI in their job search. 62% of employers reject AI CVs. The EU AI Act hiring rules land in December 2027. Here is what you actually need to know.
 - [The Apprenticeship Paradox](https://the-common-people.com/dispatch-apprenticeship-paradox): Britain has the best answer to its skills crisis on the table, so why won't business pick it up? A fully sourced look at apprenticeships in 2026.
 - [How to Embed Apprenticeships Into Your HR Strategy](https://the-common-people.com/dispatch-embed-apprenticeships): A practical guide for HR leaders on making apprenticeships core to your workforce: the four barriers, how to beat each one, and the business case.
 - [The EU AI Act: What UK Businesses and Recruiters Need to Know](https://the-common-people.com/dispatch-eu-ai-act): The EU AI Act is live. UK firms are in scope. Most modern hiring tech is classified as high-risk. Here is what it means, who it catches and what to do now.
@@ -16,7 +16,7 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [Where Milburn Falls Short: The Small-Firm Fix the Report Missed](https://the-common-people.com/dispatch-milburn-falls-short): Milburn's final report offers small firms a £3,000 grant against a £15,600 first-year apprentice wage. The fix it missed, and a petition to sign.
 - [The Recruitment Model Is Overdue A Rethink](https://the-common-people.com/dispatch-recruitment-rethink): An honest take on exclusivity and why the recruitment model needs to change. Sourced and sense-checked. A Com’mon People Dispatch opinion piece.
 - [The View From Outside The Glass](https://the-common-people.com/dispatch-report-hertfordshire): Why Hertfordshire and Home Counties businesses are struggling to recruit in 2026. 14 pages, 28 sources, every claim referenced.
-- [Skills Bootcamps. Shh. It's a Secret.](https://the-common-people.com/dispatch-skills-bootcamps): Free, up to 16 weeks and a guaranteed job interview. Why Skills Bootcamps are one of the best kept secrets in fixing youth unemployment and skills shortages, with every figure sourced.
+- [Skills Bootcamps. Shh. It's a Secret.](https://the-common-people.com/dispatch-skills-bootcamps): Free, up to 16 weeks and a guaranteed job interview at the end. 60,410 people started a Skills Bootcamp in one year, yet employers barely know they exist. What they are, how they work, how they are funded. All sourced.
 - [The Silence That Does The Damage](https://the-common-people.com/dispatch-stop-ghosting): 65% of UK job seekers have been ghosted by a recruiter. 86% say it left them depressed. One recruiter with nine years in the industry is putting their hands up.
 - [You Don't Have a Skills Shortage. You Have a Training Shortage.](https://the-common-people.com/dispatch-training-shortage): Why employ an apprentice when experience costs £3 to £4 an hour more? Our answer, with every figure sourced: who trained that experienced hire?
 - [Keep Your Levy or Apprenticeship Funding in Your Town #KeepItLocal](https://the-common-people.com/dispatch-your-levy-their-town): Levy payer or not, you choose where your apprenticeship funding goes. What keeping it local means, why it works harder, and what your business gets back.
@@ -39,9 +39,13 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [The Loudspeaker, Edition 05 · October 2026](https://the-common-people.com/loudspeaker-edition-05): Edition 05, October 2026. Eight fresh UK stories on the gap between what we assume at work and what is actually there, written by Neil Copping.
 - [The Loudspeaker, Edition 06 · November 2026](https://the-common-people.com/loudspeaker-edition-06): Edition 06, November 2026. The month the Employment Rights Act started doing the talking. Eight fresh UK stories for HR, apprenticeships and recruitment, written by Neil Copping.
 
+## Campaigns (what we're asking employers and recruiters to change)
+
+- [Campaigns | The Com'mon People](https://the-common-people.com/campaigns): The Com'mon People's campaigns: things we're asking the recruitment industry and employers to change, each one built on a sourced dispatch with one clear ask.
+
 ## Free tools and more
 
-- [Comquat for Job Seekers: free tools to get you hired](https://comquat-talent.com/job-seekers): Beyond the Obvious, Interview Prep, CV Rewrite, the CV Builder and the pitch video, all free with one account.
+- [Comquat for Job Seekers: free tools to get you hired](https://comquat-talent.com/): Beyond the Obvious, Interview Prep, CV Rewrite, the CV Builder and the pitch video, all free with one account.
 - [Beyond the Obvious](https://cv.the-common-people.com/options.html): A free tool for anyone unsure what's next. It suggests real careers that may fit how you work, what you value and the life you've lived, including roles people don't often think of, then builds a CV for the ones you like.
 - [Comquat for Recruiters (coming soon)](https://comquat-talent.com/): Three apps for recruiters, coming soon: Comquat for Recruiters, the Opportunity Engine and Comquat CRM.
 - [Comquat Interview Prep](https://the-common-people.com/prep-report): Paste your CV and the job description. Get back a personalised interview prep report: real company research, a tailored pitch, sharp questions. Free.
@@ -51,4 +55,16 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [About](https://the-common-people.com/about): Who we are, why we started The Com'mon People and what we believe about recruitment.
 - [Sponsor The Loudspeaker](https://the-common-people.com/sponsor): Reach 1,100 subscribers on both sides of hiring. One clearly labelled sponsor per edition of the Loudspeaker, plus an evergreen credit on the web archive.
 - [Company information](https://the-common-people.com/legal): Who runs The Com'mon People and Comquat: Comquat Ventures UK Ltd, company number 17581616, registered in England and Wales.
-- [Contact us](https://the-common-people.com/contact): how to reach us.
+- [Contact us](https://the-common-people.com/contact): How to get in touch with The Com'mon People and Comquat: email, coaching bookings, sponsorship, account questions and safeguarding concerns.
+
+## Section pages and policies
+
+- [The Dispatches | The Com'mon People](https://the-common-people.com/dispatches): Opinion, data and plain-English explainers on hiring, AI and recruitment law: facts, sources, no flannel.
+- [Field Guides | The Com'mon People](https://the-common-people.com/guides): Free, practical field guides for jobseekers: CVs, video intros, LinkedIn, interview prep and the EVP field guide.
+- [Our policies | The Com'mon People](https://the-common-people.com/policies): Every policy for The Com'mon People and Comquat in one place: AI, privacy, safeguarding, terms, accessibility and recruiters.
+- [Our AI promise | The Com'mon People](https://the-common-people.com/ai-promise): How Comquat uses AI: you choose how much, a human checks everything before it goes anywhere, and what AI never does.
+- [Privacy & Data Notice | The Com'mon People](https://the-common-people.com/privacy): How The Com'mon People collects, uses and protects your data: newsletter signups, Comquat (our Interview Prep and CV Rewrite apps), coaching bookings and payments.
+- [Accessibility | The Com'mon People](https://the-common-people.com/accessibility): How accessible The Com'mon People and Comquat are, what we know isn't right yet, and how to tell us if something doesn't work for you.
+- [Safeguarding policy | The Com'mon People](https://the-common-people.com/safeguarding-policy): How Comquat keeps children and young people safe, who our safeguarding lead is, and what we do when a concern reaches us.
+- [Keeping young people's data safe | The Com'mon People](https://the-common-people.com/dpia-summary): A plain-English summary of Comquat's data protection impact assessment: the risks for young people, what we do about them, and what we never collect.
+- [Terms of use: Comquat Recruiters Opportunity Engine | The Com'mon People](https://the-common-people.com/opportunity-engine-terms): The terms for using the Comquat Recruiters Opportunity Engine, the business development tool for recruitment agencies from Comquat Ventures UK Ltd.
