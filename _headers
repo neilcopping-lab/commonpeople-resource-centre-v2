@@ -15,3 +15,10 @@
 
 /videos/*
   Access-Control-Allow-Origin: *
+
+# The Com'mon People app (Dec 2026): always check for a fresh copy of the offline helper and app details.
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
