@@ -639,3 +639,9 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
 .cqe-cmp .them{grid-column:1/-1;color:#5A5F66;font-size:13.5px}
 .cqe-cmp a{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:#A64B12}
 .cqe-note{margin:16px 0 0;font-size:13px;line-height:1.5;color:#5A5F66}
+
+/* Campaign pins (19 Dec 2026): "Wear the pin" on each campaign card */
+.pinrow{display:flex;align-items:center;gap:12px;margin:12px 0 2px;padding:10px 12px;border-radius:14px;background:var(--cream,#FBF6EE);border:1px solid var(--line)}
+.pinrow img{flex:0 0 auto;width:64px;height:64px}
+.pinrow span{flex:1;font-size:14px;line-height:1.4}
+.pinrow .pindl{display:block;margin-top:4px;font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.02em;text-transform:uppercase;color:var(--orange-ink,#A64B12);text-decoration:underline;text-underline-offset:3px}
