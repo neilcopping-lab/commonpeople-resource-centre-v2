@@ -1,4 +1,4 @@
-# Campaign 3 - Pay the First Year (#PayTheFirstYear)
+# Campaign 3 - Pay the First Year (#PayTheApprenticeFirstYear)
 
 Copied from the live page: https://the-common-people.com/dispatch-first-year-wage.html
 As published on the website (last site update 15 November 2026).
