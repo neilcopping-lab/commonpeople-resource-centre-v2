@@ -42,7 +42,7 @@
     box.id = "cpfree";
     box.setAttribute("aria-label", "Our tools are free");
     box.innerHTML =
-      '<div class="cfb-top"><img src="/img/cp-mark.svg" alt="">Our tools are free. For everyone, every time.</div>' +
+      '<div class="cfb-top"><img src="/img/tcp-mark.svg" alt="">Our tools are free. For everyone, every time.</div>' +
       '<button class="cfb-x" type="button" aria-label="Close">&times;</button>' +
       '<div class="cfb-body"><p>Our CV Rewrite and Interview Prep tools cost nothing, and a free account gets you Beyond the Obvious, the CV Builder and the pitch video too. No card, no credits, no catch.</p>' +
       '<div class="cfb-btns"><a class="cfb-prep" href="https://prep.the-common-people.com">Interview Prep</a>' +
