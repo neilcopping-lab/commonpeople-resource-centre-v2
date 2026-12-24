@@ -661,12 +661,12 @@ h1,h2,h3,h4{font-weight:800;letter-spacing:-.022em;line-height:1.08}
 .eyebrow,.small-cap{font-weight:700;font-size:15px}
 /* menu */
 .nav{background:#fff;backdrop-filter:none}
-.plates.brand img{height:46px}.plates.brand.foot img{height:40px}
+.plates.brand img{height:66px}.plates.brand.foot img{height:78px}
 .links{font-weight:600}.nav .row>.links a{font-size:15px;color:var(--ink)}
 .links a:hover,.links a[aria-current]{color:var(--orange-ink)}
 .links a[aria-current]{font-weight:800}
 .cq-nav{color:var(--orange-ink)!important;font-weight:700}
-/* buttons: round, like the fruit */
+/* buttons: round, like the circles */
 body:not(.cq-landing) .btn,body:not(.cq-landing) .btn.lg{border-radius:999px;box-shadow:none;background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:12px 22px;border:2px solid var(--ink)}
 body:not(.cq-landing) .btn.lg{padding:14px 26px;font-size:17px}
 body:not(.cq-landing) .btn:hover{background:#33373D;border-color:#33373D;box-shadow:none;transform:none}
@@ -713,9 +713,10 @@ body:not(.cq-landing) .btn.cq-btn-alt{background:transparent;color:var(--cream);
 /* footer */
 footer{background:var(--ink)}
 .fgrid h2.fh{color:var(--gold);font-size:16px}.fgrid a{font-size:15px}
-@media (max-width:920px){.nav .plates.brand img{height:34px}.hero-c{padding:36px 0 48px}}
-@media (max-width:600px){.nav .plates.brand img{height:27px}body:not(.cq-landing) .nav-actions .nav-book{font-size:13.5px;padding:9px 13px}.nav .row{gap:8px!important}}
+@media (max-width:920px){.nav .plates.brand img{height:52px}.hero-c{padding:36px 0 48px}}
+@media (max-width:600px){.nav .plates.brand img{height:46px}body:not(.cq-landing) .nav-actions .nav-book{font-size:13.5px;padding:9px 13px}.nav .row{gap:8px!important}}
 form .row button[type=submit],.news button,form button.btn[type=submit]{color:var(--ink)!important}
 body:not(.cq-landing) .cf-hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
-@media (max-width:600px){.nav-actions{gap:8px!important;flex:none}.burger{flex:none;min-width:44px;justify-content:center;border-color:var(--ink)}.nav .plates.brand{min-width:0;flex:0 1 auto}.nav .plates.brand img{height:22px}body:not(.cq-landing) .nav-actions .nav-book{font-size:12.5px;padding:8px 11px;letter-spacing:-.01em}}
+@media (max-width:600px){.nav-actions{gap:8px!important;flex:none}.burger{flex:none;min-width:44px;justify-content:center;border-color:var(--ink)}.nav .plates.brand{min-width:0;flex:0 1 auto}.nav .plates.brand img{height:46px}body:not(.cq-landing) .nav-actions .nav-book{font-size:12.5px;padding:8px 11px;letter-spacing:-.01em}}
 @media (max-width:365px){.nav-actions .nav-book{display:none!important}}
+.cq-brand img{height:62px!important;width:auto!important}@media (max-width:920px){.cq-brand img{height:48px!important}}
