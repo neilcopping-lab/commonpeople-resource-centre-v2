@@ -720,3 +720,4 @@ body:not(.cq-landing) .cf-hero .btn.ghost{color:var(--ink);border-color:var(--in
 @media (max-width:600px){.nav-actions{gap:8px!important;flex:none}.burger{flex:none;min-width:44px;justify-content:center;border-color:var(--ink)}.nav .plates.brand{min-width:0;flex:0 1 auto}.nav .plates.brand img{height:46px}body:not(.cq-landing) .nav-actions .nav-book{font-size:12.5px;padding:8px 11px;letter-spacing:-.01em}}
 @media (max-width:365px){.nav-actions .nav-book{display:none!important}}
 .cq-brand img{height:62px!important;width:auto!important}@media (max-width:920px){.cq-brand img{height:48px!important}}
+.cq-hero .cta{display:flex!important;flex-wrap:wrap;gap:14px}
