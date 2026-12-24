@@ -88,8 +88,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap">
-<link rel="stylesheet" href="cp2.css?v=20261224a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="cp2.css?v=20261205b">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/app-icon-apple-180.png?v=20261220">
   <script defer data-site-id="88bb72ef-58ce-4e73-a307-471e35e35b1b" data-api="https://savri.io" src="https://savri.io/script.js"></script>
@@ -103,52 +103,52 @@
 <script defer src="/cp-app.js?v=20261218b"></script>
 <style>
 /* Homepage preview (UX review, 19 Dec 2026): stories first, whole cards are links, swipe strip on phones. */
-.hp-lead{display:grid;gap:0;background:#fff;border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 24px 50px -24px rgba(23,25,28,.55);color:var(--ink);text-decoration:none;transition:transform .15s ease}
+.hp-lead{display:grid;gap:0;background:#fff;border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 24px 50px -24px rgba(22,31,41,.55);color:var(--ink);text-decoration:none;transition:transform .15s ease}
 .hp-lead:hover{transform:translateY(-3px)}
 .hp-lead .hp-img{display:block;aspect-ratio:16/9;background-size:cover}
 .hp-lead .hp-body{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px}
-.hp-lead .hp-h{font-family:var(--display);font-size:clamp(24px,2.6vw,32px);line-height:1.02;color:var(--navy);font-weight:800}
-.hp-lead .hp-p{color:#17191C;font-size:16px;line-height:1.5}
-.hp-kicker{overflow-wrap:anywhere;font-family:var(--label);font-weight:700;font-size:13px;color:var(--teal-ink)}
-.hp-meta{font-family:var(--label);font-weight:600;font-size:13px;color:var(--muted)}
-.hp-go{font-family:var(--label);font-weight:700;font-size:13px;color:var(--orange-ink);margin-top:auto;padding-top:6px}
+.hp-lead .hp-h{font-family:var(--display);text-transform:uppercase;font-size:clamp(24px,2.6vw,32px);line-height:1.02;color:var(--navy)}
+.hp-lead .hp-p{color:#3E4A55;font-size:16px;line-height:1.5}
+.hp-kicker{overflow-wrap:anywhere;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink)}
+.hp-meta{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hp-go{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--orange-ink);margin-top:auto;padding-top:6px}
 .hp-lead:hover .hp-go,.hp-card:hover .hp-go{text-decoration:underline}
 .hp-lead:focus-visible,.hp-card:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .hp-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .hp-head h2{margin:6px 0 0}
-.hp-head .hp-all{font-family:var(--label);font-weight:700;font-size:14px;color:var(--orange-ink)}
+.hp-head .hp-all{font-family:var(--label);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--orange-ink)}
 .hp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .hp-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .hp-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;transition:transform .15s ease}
 .hp-card:hover{transform:translateY(-3px)}
 .hp-card .hp-img{display:block;aspect-ratio:16/10;background-size:cover}
 .hp-card .hp-body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
-.hp-card .hp-h{font-family:var(--display);font-size:21px;line-height:1.05;color:var(--navy);font-weight:800}
+.hp-card .hp-h{font-family:var(--display);text-transform:uppercase;font-size:21px;line-height:1.05;color:var(--navy)}
 .hp-card .hp-p{color:var(--muted);font-size:15px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .camp .hp-card{border-top:4px solid var(--orange)}
 .camp .hp-kicker{color:var(--orange-ink)}
 .hp-swipe{display:none}
 .hp-hire{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;align-items:center}
-.hp-hire b{font-family:var(--label);font-size:13px;color:var(--navy);margin-right:4px}
+.hp-hire b{font-family:var(--label);text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--navy);margin-right:4px}
 .hp-hire a{font-family:var(--label);font-weight:600;font-size:14px;padding:9px 14px;border:2px solid var(--navy);border-radius:999px;color:var(--navy);text-decoration:none}
-.hp-hire a:hover{background:rgba(31,107,69,.14)}
+.hp-hire a:hover{background:rgba(90,169,194,.14)}
 .hp-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
 .hp-tools a{display:flex;flex-direction:column;gap:4px;background:#fff;border:2px solid #FFD2A8;border-radius:16px;padding:14px 16px;color:#17191C;text-decoration:none}
 .hp-tools a:hover{border-color:#FF8A1F}
-.hp-tools b{font-family:var(--label);font-size:13px;color:#B85A08}
+.hp-tools b{font-family:var(--label);text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:#B85A08}
 .hp-tools span{font-weight:700;font-size:16px}
 .hp-ls{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.hp-ls .txt p{color:#E3DDD3;font-size:17px;margin:14px 0 0}
+.hp-ls .txt p{color:#C6CFD8;font-size:17px;margin:14px 0 0}
 .hp-ls .txt a.edlink{color:var(--gold);font-weight:700}
 .hp-why{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:start}
 .hp-why h2{margin:8px 0 14px}
 .hp-why p{font-size:17px;line-height:1.6;margin:0 0 14px;color:var(--ink)}
 .hp-why .hp-believe{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px 24px;box-shadow:var(--shadow)}
-.hp-why .hp-believe h3{font-family:var(--label);font-size:14px;color:var(--teal-ink);margin:0 0 10px}
+.hp-why .hp-believe h3{font-family:var(--label);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink);margin:0 0 10px}
 .hp-why ul{list-style:none;margin:0;padding:0}
-.hp-why li{font-family:var(--display);font-size:19px;line-height:1.15;color:var(--navy);padding:10px 0;border-top:1px solid var(--line);font-weight:800}
+.hp-why li{font-family:var(--display);text-transform:uppercase;font-size:19px;line-height:1.15;color:var(--navy);padding:10px 0;border-top:1px solid var(--line)}
 .hp-why li:first-child{border-top:0}
-.hp-why .hp-all{font-family:var(--label);font-weight:700;font-size:14px;color:var(--orange-ink)}
+.hp-why .hp-all{font-family:var(--label);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--orange-ink)}
 .hp-bob{font-weight:700;margin-top:10px}
 @media (max-width:920px){
   .hero-c .hc-grid{gap:22px}
@@ -172,7 +172,7 @@
   .hp-strip .hp-card{flex:0 0 80%;scroll-snap-align:start;flex-direction:column}
   .hp-strip .hp-card .hp-img{width:100%;aspect-ratio:16/9;min-height:0;background-position:left center!important}
   .hp-strip .hp-card .hp-p{-webkit-line-clamp:3}
-  .hp-swipe{display:block;font-family:var(--label);font-weight:600;font-size:13px;color:var(--muted);margin:2px 0 0}
+  .hp-swipe{display:block;font-family:var(--label);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:2px 0 0}
   section.hp-sec{padding:34px 0}
 }
 @media (prefers-reduced-motion:reduce){.hp-lead,.hp-card{transition:none}}
@@ -197,11 +197,11 @@
 <!-- NAV -->
 <header class="nav">
   <div class="wrap row">
-    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo.svg" alt="The Com'mon People" width="694" height="90"></a>
+    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo.svg" alt="The Com'mon People" width="453" height="170"></a>
     <nav class="links" id="cpnav" aria-label="Primary">
       <a href="/guides">Guides</a><a href="/dispatches">Dispatches</a><a href="/campaigns">Campaigns</a><a href="/loudspeaker">Loudspeaker</a>
       <a href="/apprenticeships">Apprenticeships</a><a href="/commons-family">The Commons</a><a href="/about">About</a>
-      <a class="cq-nav" href="#our-tools"><img src="img/cp-mark.svg" alt="" width="15" height="18" style="display:inline-block;height:1.15em;width:auto;vertical-align:-.2em;margin-right:5px">Our Tools</a>
+      <a class="cq-nav" style="color:#E2650B;font-weight:700" href="#comquat-engines"><img src="img/comquat-mark.svg" alt="" width="15" height="18" style="display:inline-block;height:1.15em;width:auto;vertical-align:-.2em;margin-right:5px">Comquat Tools</a>
     </nav>
     <div class="nav-actions">
       <a class="btn orange nav-book" href="/#subscribe">Get The Loudspeaker</a>
@@ -244,7 +244,7 @@
     <div class="hp-grid" data-hp="Field Guides">
       <a class="hp-card" href="/guide-cv"><span class="hp-img" style="background-image:url('img/guide-cv-hero.jpg');background-image:image-set(url('img/guide-cv-hero.webp') type('image/webp'),url('img/guide-cv-hero.jpg') type('image/jpeg'));background-position:left center"></span><span class="hp-body"><span class="hp-kicker">Field Guide N&deg;01</span><span class="hp-h">The CV That Gets Read</span><span class="hp-p">Seven stops, two universal don'ts and a personal statement that doesn't read like a press release.</span><span class="hp-meta">Free</span><span class="hp-go">Read the CV guide &rarr;</span></span></a><a class="hp-card" href="/guide-video-intro"><span class="hp-img" style="background-image:url('img/guide-video-intro-hero.jpg');background-image:image-set(url('img/guide-video-intro-hero.webp') type('image/webp'),url('img/guide-video-intro-hero.jpg') type('image/jpeg'));background-position:left center"></span><span class="hp-body"><span class="hp-kicker">Field Guide N&deg;02</span><span class="hp-h">The 90 Seconds That Get You In The Room</span><span class="hp-p">The script, the setup and the six things that kill an intro video before it starts.</span><span class="hp-meta">Free</span><span class="hp-go">Read the intro video guide &rarr;</span></span></a><a class="hp-card" href="/guide-interview-prep"><span class="hp-img" style="background-image:url('img/guide-interview-prep-hero.jpg');background-image:image-set(url('img/guide-interview-prep-hero.webp') type('image/webp'),url('img/guide-interview-prep-hero.jpg') type('image/jpeg'));background-position:left center"></span><span class="hp-body"><span class="hp-kicker">Field Guide N&deg;04</span><span class="hp-h">Interview Prep Pack</span><span class="hp-p">Eight frameworks, scripts and checklists. Treat it like a performance, not a chat.</span><span class="hp-meta">Free</span><span class="hp-go">Read the interview prep pack &rarr;</span></span></a><a class="hp-card" href="/guide-05-evp"><span class="hp-img" style="background-image:url('img/guide-05-evp-hero.jpg');background-image:image-set(url('img/guide-05-evp-hero.webp') type('image/webp'),url('img/guide-05-evp-hero.jpg') type('image/jpeg'));background-position:left center"></span><span class="hp-body"><span class="hp-kicker">Field Guide N&deg;05</span><span class="hp-h">The EVP Field Guide</span><span class="hp-p">What you offer, why it matters and how to build a measurable employee value proposition. 45 sources, five case studies.</span><span class="hp-meta">Free</span><span class="hp-go">Read the EVP guide &rarr;</span></span></a>
     </div>
-    <p class="door-note">Rather talk it through with a person? Book a one-to-one CV or interview coaching call with Neil, &pound;45 for 30 minutes. It's the one thing we charge job seekers for. <a href="https://cal.com/the-common-people.com/interviewcoaching" target="_blank" rel="noopener">Book a coaching call &rarr;</a></p>
+    <p class="door-note">Rather talk it through with a person? Book a one-to-one CV or interview coaching call with Neil, &pound;45 for 30 minutes. It's the one thing we charge for. <a href="https://cal.com/the-common-people.com/interviewcoaching" target="_blank" rel="noopener">Book a coaching call &rarr;</a></p>
   </div>
 </section>
 
@@ -276,7 +276,7 @@
       <button class="btn orange lg" type="submit">Subscribe</button>
     </form>
     <label class="consent"><input type="checkbox" name="consent" required> <span>Yes, send me the monthly Loudspeaker. I've read the <a href="/privacy">Privacy Notice</a>. Unsubscribe any time.</span></label>
-    <p id="cp-subscribe-msg" role="status" aria-live="polite" style="font-size:13px;color:#D9D4CB;margin:14px 0 0;min-height:18px"></p>
+    <p id="cp-subscribe-msg" role="status" aria-live="polite" style="font-size:13px;color:#AEBAC6;margin:14px 0 0;min-height:18px"></p>
     </div>
   </div>
 </section>
@@ -296,23 +296,23 @@
   <div class="wrap">
     <div class="hp-hire" data-hp="Employer links"><b>If you hire, start here:</b><a href="/guide-05-evp">The EVP Field Guide</a><a href="/dispatch-evp-examples-uk">EVP examples that worked</a><a href="/dispatch-stop-ghosting">Stop Ghosting</a><a href="/dispatch-your-levy-their-town">Keep your levy local</a></div>
     <div class="feature alt">
-    <div class="txt"><span class="eyebrow">Apprenticeships</span><h2>Apprenticeships. Worth fighting for.</h2><p>Why they matter for young people leaving school and college, the barriers that keep getting in the way, and the case for businesses doing the right thing, both commercially and for society.</p><p style="font-family:var(--label);font-weight:600;font-size:12.5px;color:var(--muted)">8 min read · Figures sourced · Free, always</p><div class="cta"><a class="btn lg orange" href="/apprenticeships">Start here &rarr;</a></div></div>
+    <div class="txt"><span class="eyebrow">Apprenticeships</span><h2>Apprenticeships. Worth fighting for.</h2><p>Why they matter for young people leaving school and college, the barriers that keep getting in the way, and the case for businesses doing the right thing, both commercially and for society.</p><p style="font-family:var(--label);font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)">8 min read · Figures sourced · Free, always</p><div class="cta"><a class="btn lg orange" href="/apprenticeships">Start here &rarr;</a></div></div>
     <a class="art gold poster lockup" style="background-image:url('img/apprenticeships-hero.jpg');background-image:image-set(url('img/apprenticeships-hero.webp') type('image/webp'),url('img/apprenticeships-hero.jpg') type('image/jpeg'))" href="/apprenticeships" aria-label="Apprenticeships. Worth fighting for."></a>
     </div>
   </div>
 </section>
 
 <!-- COMQUAT ENGINES: one short panel; prices and comparisons live on each tool's own site. -->
-<section class="tight hp-sec" id="our-tools" style="padding-top:36px;padding-bottom:36px">
+<section class="tight hp-sec" id="comquat-engines" style="padding-top:36px;padding-bottom:36px">
   <div class="wrap" style="position:relative;overflow:hidden;background:#FFF3E2;border:2px solid #FF8A1F;border-radius:26px;padding:28px 28px 26px 40px">
     <span aria-hidden="true" style="position:absolute;left:0;top:0;bottom:0;width:12px;background:linear-gradient(180deg,#FFB547 0%,#FF8A1F 50%,#F25C54 100%)"></span>
-    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><img src="img/cp-logo.svg" alt="The Com'mon People" width="694" height="90" style="height:32px;width:auto;flex:none" loading="lazy"><span class="eyebrow" style="margin:0">Free tools and Commercial</span></div>
+    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><img src="img/comquat-logo.svg" alt="Comquat" width="150" height="39" style="height:32px;width:auto;flex:none" loading="lazy"><span class="eyebrow" style="margin:0">Comquat Engines, from The Com'mon People</span></div>
     <h2 style="margin:12px 0 8px;font-size:clamp(26px,3.4vw,38px)">Tools that do the heavy lifting.</h2>
-    <p style="margin:0;font-size:18px;line-height:1.55;max-width:820px">The guides here tell you how it should work. Our tools do the work: free tools for people looking for a job, a CRM for recruiters with engines built in, and the same CRM for any sales team. Built by someone who's been the manager, the candidate and the recruiter.</p>
+    <p style="margin:0;font-size:18px;line-height:1.55;max-width:820px">The guides here tell you how it should work. Comquat Engines do the work: free tools for people looking for a job, a CRM for recruiters with engines built in, and the same CRM for any sales team. Built by someone who's been the manager, the candidate and the recruiter.</p>
     <div class="hp-tools">
       <a href="https://comquat-talent.com/"><b>For job seekers</b><span>Free tools, every time &rarr;</span></a>
-      <a href="https://recruiters.the-common-people.com/"><b>For recruiters</b><span>Commercial for Recruiters &rarr;</span></a>
-      <a href="https://comquatsales.com/"><b>For BD teams</b><span>Commercial for BD Teams &rarr;</span></a>
+      <a href="https://recruiters.the-common-people.com/"><b>For recruiters</b><span>Comquat for Recruiters &rarr;</span></a>
+      <a href="https://comquatsales.com/"><b>For BD teams</b><span>Comquat for BD Teams &rarr;</span></a>
     </div>
   </div>
 </section>
@@ -320,7 +320,7 @@
 <!-- THE COMMONS: CARTOON FAMILY -->
 <style>
 .cf-home-art{display:block;aspect-ratio:4/3;min-height:300px}
-.cf-home-art img{position:absolute;z-index:1;width:30%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;border:5px solid #FFF3E2;border-radius:12px;box-shadow:0 16px 30px -14px rgba(0,0,0,.7);transition:transform .25s ease}
+.cf-home-art img{position:absolute;z-index:1;width:30%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;border:5px solid #FBF7EC;border-radius:12px;box-shadow:0 16px 30px -14px rgba(0,0,0,.7);transition:transform .25s ease}
 .cf-home-art:hover img{transform:rotate(0deg) scale(1.04)}
 .cf-home-art .cap{z-index:3}
 .feature .cf-home-video{aspect-ratio:16/9;min-height:0;background:#000}
@@ -341,13 +341,13 @@
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><a class="plates brand foot" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo-reversed.svg" alt="The Com'mon People" width="694" height="90" loading="lazy" decoding="async"></a><p class="fabout">A free resource centre for the people on both sides of recruitment. Built on mutual aid.</p><span class="sticker orange" style="margin-top:16px">Free, always</span></div>
+      <div><a class="plates brand foot" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo-reversed.svg" alt="The Com'mon People" width="453" height="170" loading="lazy" decoding="async"></a><p class="fabout">A free resource centre for the people on both sides of recruitment. Built on mutual aid.</p><span class="sticker orange" style="margin-top:16px">Free, always</span></div>
       <div><h2 class="fh">Guides</h2><a href="/guides">All Field Guides</a><a href="/guide-cv">The CV that gets read</a><a href="/guide-video-intro">The intro video</a><a href="/guide-interview-prep">Interview prep</a><a href="/guide-05-evp">The EVP field guide</a></div>
       <div><h2 class="fh">Read</h2><a href="/dispatches">All Dispatches</a><a href="/campaigns">Our campaigns</a><a href="/apprenticeships">Apprenticeships</a><a href="/loudspeaker">The Loudspeaker</a></div>
-      <div><h2 class="fh">Tools</h2><a href="https://comquat-talent.com/">Free tools for job seekers</a><a href="https://recruiters.the-common-people.com/">Commercial: for recruiters</a><a href="https://comquatsales.com/">Commercial: for BD teams</a><a href="/#our-tools">All our tools</a></div>
+      <div><h2 class="fh">Comquat</h2><a href="https://comquat-talent.com/">Free tools for job seekers</a><a href="https://recruiters.the-common-people.com/">For recruiters</a><a href="https://comquatsales.com/">For BD teams</a><a href="/#comquat-engines">All Comquat Engines</a></div>
       <div><h2 class="fh">About</h2><a href="/about">About us</a><a href="/commons-family">The Commons</a><a href="/sponsor">Sponsor the Loudspeaker</a><a href="/contact">Contact</a><a href="/get-the-app">Get the app</a></div>
     </div>
-    <div class="fbottom"><span>© 2026 The Com'mon People. Built on mutual aid. Free, always.</span><nav class="flegal" aria-label="Legal"><a href="/policies">Our policies</a><a href="/privacy">Privacy notice</a><a href="/privacy#cookies">Cookies</a><a href="/legal">Company information</a><a href="/ai-promise">Our AI promise</a><a href="/accessibility">Accessibility</a></nav><p class="fco">The Com'mon People is run by Comquat Ventures UK Ltd, a company registered in England and Wales, company number 17581616. Registered office: 102 Stevenage Road, Hitchin, SG4 9DQ.</p></div>
+    <div class="fbottom"><span>© 2026 The Com'mon People. Built on mutual aid. Free, always.</span><nav class="flegal" aria-label="Legal"><a href="/policies">Our policies</a><a href="/privacy">Privacy notice</a><a href="/privacy#cookies">Cookies</a><a href="/legal">Company information</a><a href="/ai-promise">Our AI promise</a><a href="/accessibility">Accessibility</a></nav><p class="fco">The Com'mon People and Comquat are run by Comquat Ventures UK Ltd, a company registered in England and Wales, company number 17581616. Registered office: 102 Stevenage Road, Hitchin, SG4 9DQ.</p></div>
   </div>
 </footer>
 
@@ -357,7 +357,7 @@
   if(burger&&nav){burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o?"true":"false");});}
   var f=document.getElementById("cp-subscribe"),m=document.getElementById("cp-subscribe-msg");
   if(f){f.addEventListener("submit",async function(e){
-    e.preventDefault();m.style.color="#D9D4CB";m.textContent="One moment...";
+    e.preventDefault();m.style.color="#AEBAC6";m.textContent="One moment...";
     try{
       var r=await fetch("https://cv.the-common-people.com/api/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:f.email.value.trim(),company:f.company.value})});
       var d=await r.json().catch(function(){return {};});

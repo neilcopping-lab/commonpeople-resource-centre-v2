@@ -82,56 +82,56 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap">
-<link rel="stylesheet" href="cp2.css?v=20261224a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="cp2.css?v=20261205b">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/app-icon-apple-180.png?v=20261220">
 <script defer data-site-id="88bb72ef-58ce-4e73-a307-471e35e35b1b" data-api="https://savri.io" src="https://savri.io/script.js"></script>
 <style>
 /* ===== The Commons page. Everything here is scoped with cf- so it can't clash with cp2.css ===== */
 .cf-dots{position:relative;isolation:isolate}
-.cf-dots::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,243,226,.10) 1px,transparent 1.6px);background-size:18px 18px;z-index:-1;pointer-events:none}
+.cf-dots::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(236,230,216,.10) 1px,transparent 1.6px);background-size:18px 18px;z-index:-1;pointer-events:none}
 
 /* hero */
 .cf-hero{background:var(--navy);color:var(--cream);padding:70px 0 80px;overflow:hidden}
 .cf-hero .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;align-items:center}
-.cf-hero h1{font-size:clamp(56px,8.6vw,112px);color:var(--cream);}
-.cf-hero .lead{color:#E3DDD3;font-size:19px;max-width:46ch;margin:22px 0 0}
+.cf-hero h1{font-size:clamp(56px,8.6vw,112px);color:var(--cream);letter-spacing:.5px}
+.cf-hero .lead{color:#C6CFD8;font-size:19px;max-width:46ch;margin:22px 0 0}
 .cf-hero .lead b{color:var(--gold);font-weight:600}
 .cf-hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.cf-hero .btn.ghost{color:var(--cream);border-color:rgba(255,243,226,.35)}
+.cf-hero .btn.ghost{color:var(--cream);border-color:rgba(236,230,216,.35)}
 .cf-hero .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
 .cf-kicker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
 
 /* scrapbook collage */
 .cf-collage{position:relative;height:560px}
-.cf-pol{position:absolute;width:30%;background:#FFF3E2;padding:8px 8px 0;border-radius:12px;box-shadow:0 22px 40px -18px rgba(0,0,0,.7);transform:rotate(var(--r,0deg));transition:transform .25s ease}
+.cf-pol{position:absolute;width:30%;background:#FBF7EC;padding:8px 8px 0;border-radius:12px;box-shadow:0 22px 40px -18px rgba(0,0,0,.7);transform:rotate(var(--r,0deg));transition:transform .25s ease}
 .cf-pol:hover{transform:rotate(0deg) scale(1.06);z-index:9}
 .cf-pol-new{z-index:7}
 .cf-pol-new span{font-size:15px;padding:5px 0 6px}
-.cf-pol img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:7px;border:2px solid #17191C}
-.cf-pol span{display:block;text-align:center;font-family:var(--display);color:#17191C;font-size:18px;padding:7px 0 8px;font-weight:800}
-.cf-bubble{position:absolute;right:-2%;bottom:3%;z-index:8;background:var(--gold);color:#17191C;font-family:var(--label);font-weight:700;font-size:13px;line-height:1.3;padding:12px 16px;border-radius:16px;border:2.5px solid #17191C;max-width:190px;transform:rotate(4deg);box-shadow:0 8px 0 rgba(23,25,28,.5)}
-.cf-bubble::before{content:"";position:absolute;left:26px;top:-14px;border:10px solid transparent;border-bottom-color:#17191C}
+.cf-pol img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:7px;border:2px solid #14110E}
+.cf-pol span{display:block;text-align:center;font-family:var(--display);text-transform:uppercase;color:#14110E;font-size:18px;letter-spacing:.5px;padding:7px 0 8px}
+.cf-bubble{position:absolute;right:-2%;bottom:3%;z-index:8;background:var(--gold);color:#14110E;font-family:var(--label);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:13px;line-height:1.3;padding:12px 16px;border-radius:16px;border:2.5px solid #14110E;max-width:190px;transform:rotate(4deg);box-shadow:0 8px 0 rgba(20,17,14,.5)}
+.cf-bubble::before{content:"";position:absolute;left:26px;top:-14px;border:10px solid transparent;border-bottom-color:#14110E}
 .cf-float{animation:cf-bob 5s ease-in-out infinite}
 .cf-float:nth-child(2n){animation-duration:6.2s}.cf-float:nth-child(3n){animation-duration:7s}
 @keyframes cf-bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
 
 /* episode */
 .cf-ep{display:grid;grid-template-columns:1.35fr .65fr;gap:34px;align-items:start}
-.cf-screen{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:var(--navy);border:3px solid #17191C;box-shadow:0 12px 0 #17191C}
+.cf-screen{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:var(--navy);border:3px solid #14110E;box-shadow:0 12px 0 #14110E}
 .cf-screen iframe,.cf-screen video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .cf-teaser{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:24px 26px;color:var(--cream)}
 .cf-teaser .faces{display:flex;justify-content:center;gap:0}
 .cf-teaser .faces img{width:15%;aspect-ratio:1;object-fit:cover;object-position:50% 18%;border-radius:50%;border:3px solid var(--cream);margin-left:-2.5%;box-shadow:0 8px 16px -8px #000}
 .cf-teaser .faces img:first-child{margin-left:0}
-.cf-teaser .big{font-family:var(--display);font-size:clamp(26px,4.4vw,52px);line-height:.95;text-align:center;font-weight:800}
+.cf-teaser .big{font-family:var(--display);text-transform:uppercase;font-size:clamp(26px,4.4vw,52px);line-height:.95;text-align:center}
 .cf-teaser .big em{font-style:normal;color:var(--gold)}
 .cf-count{display:flex;justify-content:center;gap:12px}
-.cf-count div{background:rgba(255,243,226,.08);border:1.5px solid rgba(255,243,226,.25);border-radius:12px;padding:8px 14px;text-align:center;min-width:74px}
-.cf-count b{display:block;font-family:var(--display);font-size:30px;color:var(--orange-ink,#B44E00);line-height:1;font-weight:800}
-.cf-count span{font-family:var(--label);font-size:11px;color:#D9D4CB}
-.cf-play{position:absolute;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--orange);display:grid;place-items:center;border:2.5px solid #17191C;opacity:.55}
+.cf-count div{background:rgba(236,230,216,.08);border:1.5px solid rgba(236,230,216,.25);border-radius:12px;padding:8px 14px;text-align:center;min-width:74px}
+.cf-count b{display:block;font-family:var(--display);font-size:30px;color:var(--orange-ink,#A64B12);line-height:1}
+.cf-count span{font-family:var(--label);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#AEBAC6}
+.cf-play{position:absolute;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--orange);display:grid;place-items:center;border:2.5px solid #14110E;opacity:.55}
 .cf-play svg{width:24px;height:24px;color:#fff;margin-left:3px}
 .cf-epinfo .num{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
 .cf-epinfo h2{font-size:clamp(30px,3.6vw,44px)}
@@ -141,19 +141,19 @@
 .cf-stars img:first-child{margin-left:0}
 .cf-res{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
 .cf-read{scroll-margin-top:120px;margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
-.cf-read summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--ink,#17191C);padding:6px 0}
-.cf-read summary:focus-visible{outline:3px solid var(--teal-ink,#1F6B45);outline-offset:3px;border-radius:4px}
+.cf-read summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--ink,#161F29);padding:6px 0}
+.cf-read summary:focus-visible{outline:3px solid var(--teal-ink,#2A7385);outline-offset:3px;border-radius:4px}
 .cf-read-note{font-size:15px}
 .cf-read-body{margin-top:10px;max-height:28em;overflow:auto;padding-right:6px}
-.cf-read-body:focus-visible{outline:3px solid var(--teal-ink,#1F6B45)}
-.cf-epinfo .cf-read-body p{margin:0 0 10px;color:var(--ink,#17191C);font-size:16px;line-height:1.55}
+.cf-read-body:focus-visible{outline:3px solid var(--teal-ink,#2A7385)}
+.cf-epinfo .cf-read-body p{margin:0 0 10px;color:var(--ink,#161F29);font-size:16px;line-height:1.55}
 .cf-epinfo .cf-read-body .cf-read-scene{color:var(--muted);font-style:italic}
-.cf-res h3{font-family:var(--label);font-weight:700;font-size:13px;color:var(--teal-ink,#1F6B45)}
+.cf-res h3{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.12em;color:var(--teal-ink,#2A7385)}
 .cf-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .cf-chip{font-family:var(--label);font-weight:600;font-size:14px;border:1.5px solid var(--orange);color:var(--ink);border-radius:999px;padding:8px 14px;background:#fff;transition:background .15s,color .15s}
-.cf-chip:hover{background:var(--orange);color:#17191C}
+.cf-chip:hover{background:var(--orange);color:#fff}
 .cf-howl{display:flex;gap:14px;align-items:center;margin-top:22px;background:var(--tint);border-radius:var(--radius);padding:12px 14px}
-.cf-howl img{width:62px;height:62px;border-radius:12px;object-fit:cover;object-position:50% 20%;border:2px solid #17191C}
+.cf-howl img{width:62px;height:62px;border-radius:12px;object-fit:cover;object-position:50% 20%;border:2px solid #14110E}
 .cf-howl p{margin:0;font-size:14.5px;color:var(--ink)}
 
 /* family flip cards */
@@ -164,22 +164,22 @@
 .cf-flip:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
 .cf-flip .inner{position:relative;aspect-ratio:4/5.6;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
 .cf-flip[aria-pressed="true"] .inner{transform:rotateY(180deg)}
-.cf-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--radius-lg);overflow:hidden;border:2.5px solid #17191C;box-shadow:0 8px 0 #17191C}
-.cf-front{background:var(--c,#FFB547);display:flex;flex-direction:column}
-.cf-front img{width:100%;flex:1;min-height:0;object-fit:cover;object-position:50% 12%;border-bottom:2.5px solid #17191C}
-.cf-front .nm{padding:12px 14px 14px;color:#17191C}
-.cf-front .nm b{display:block;font-family:var(--display);font-size:26px;line-height:1;font-weight:800}
-.cf-front .nm span{font-family:var(--label);font-weight:600;font-size:12px;}
-.cf-front .flipme{position:absolute;right:10px;top:10px;background:#17191C;color:var(--cream);font-family:var(--label);font-size:11px;font-weight:600;padding:5px 10px;border-radius:999px}
+.cf-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--radius-lg);overflow:hidden;border:2.5px solid #14110E;box-shadow:0 8px 0 #14110E}
+.cf-front{background:var(--c,#E0B03C);display:flex;flex-direction:column}
+.cf-front img{width:100%;flex:1;min-height:0;object-fit:cover;object-position:50% 12%;border-bottom:2.5px solid #14110E}
+.cf-front .nm{padding:12px 14px 14px;color:#14110E}
+.cf-front .nm b{display:block;font-family:var(--display);text-transform:uppercase;font-size:26px;line-height:1;font-weight:400}
+.cf-front .nm span{font-family:var(--label);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.cf-front .flipme{position:absolute;right:10px;top:10px;background:#14110E;color:var(--cream);font-family:var(--label);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .cf-back{transform:rotateY(180deg);background:var(--navy);color:var(--cream);padding:20px 18px;display:flex;flex-direction:column;gap:10px}
-.cf-back b{font-family:var(--display);font-size:24px;color:var(--gold);line-height:1;font-weight:800}
+.cf-back b{font-family:var(--display);text-transform:uppercase;font-size:24px;font-weight:400;color:var(--gold);line-height:1}
 .cf-back q{font-style:italic;font-size:15px;line-height:1.45;color:var(--cream)}
-.cf-back p{margin:0;font-size:14px;line-height:1.5;color:#E3DDD3}
-.cf-back .go{overflow-wrap:anywhere;margin-top:auto;font-family:var(--label);font-weight:700;font-size:12px;color:var(--orange-ink,#B44E00)}
-.cf-hint{font-family:var(--label);font-weight:600;font-size:13px;color:var(--muted);margin-top:20px}
+.cf-back p{margin:0;font-size:14px;line-height:1.5;color:#C6CFD8}
+.cf-back .go{overflow-wrap:anywhere;margin-top:auto;font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-ink,#A64B12)}
+.cf-hint{font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:20px}
 
 /* quiz */
-.cf-quiz{max-width:860px;margin:0 auto;background:#fff;border:2.5px solid #17191C;border-radius:var(--radius-lg);box-shadow:0 12px 0 #17191C;padding:34px 34px 30px;color:var(--ink)}
+.cf-quiz{max-width:860px;margin:0 auto;background:#fff;border:2.5px solid #14110E;border-radius:var(--radius-lg);box-shadow:0 12px 0 #14110E;padding:34px 34px 30px;color:var(--ink)}
 .cf-quiz .dots{display:flex;gap:8px;margin-bottom:18px}
 .cf-quiz .dots i{width:34px;height:8px;border-radius:99px;background:var(--line)}
 .cf-quiz .dots i.on{background:var(--orange)}
@@ -189,33 +189,33 @@
 .cf-opt:hover{border-color:var(--orange);transform:translateY(-2px)}
 .cf-opt:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 .cf-result{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center}
-.cf-result img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);border:2.5px solid #17191C;transform:rotate(-3deg)}
-.cf-result .you{font-family:var(--label);font-weight:700;font-size:13px;color:var(--teal-ink,#1F6B45)}
+.cf-result img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);border:2.5px solid #14110E;transform:rotate(-3deg)}
+.cf-result .you{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-ink,#2A7385)}
 .cf-result h3{margin-top:6px}
 .cf-result p{color:var(--muted);margin:12px 0 0}
-.cf-again{all:unset;cursor:pointer;margin-top:18px;display:inline-block;font-family:var(--label);font-weight:700;font-size:13px;color:var(--orange-ink,#B44E00);text-decoration:underline;text-underline-offset:3px}
+.cf-again{all:unset;cursor:pointer;margin-top:18px;display:inline-block;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-ink,#A64B12);text-decoration:underline;text-underline-offset:3px}
 
 /* episode guide */
 .cf-guide{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .cf-epcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
-.cf-epcard .top{position:relative;aspect-ratio:16/11;background:var(--c,#FFB547)}
+.cf-epcard .top{position:relative;aspect-ratio:16/11;background:var(--c,#E0B03C)}
 .cf-epcard .top img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
-.cf-epcard .epn{position:absolute;left:12px;top:12px;font-family:var(--display);font-size:22px;color:#17191C;background:#FFF3E2;border:2px solid #17191C;border-radius:10px;padding:2px 9px;transform:rotate(-4deg);font-weight:800}
+.cf-epcard .epn{position:absolute;left:12px;top:12px;font-family:var(--display);font-size:22px;color:#14110E;background:#FBF7EC;border:2px solid #14110E;border-radius:10px;padding:2px 9px;transform:rotate(-4deg)}
 .cf-epcard .when{position:absolute;right:10px;bottom:10px}
 .cf-epcard .in{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cf-epcard h3{font-size:21px}
 .cf-epcard p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.5}
 .cf-epcard .act{margin-top:auto;padding-top:12px}
-.cf-watch{all:unset;cursor:pointer;font-family:var(--label);font-weight:700;font-size:13px;color:var(--orange-ink,#B44E00)}
+.cf-watch{all:unset;cursor:pointer;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--orange-ink,#A64B12)}
 .cf-watch:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.cf-soon{font-family:var(--label);font-weight:700;font-size:13px;color:var(--muted)}
+.cf-soon{font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .cf-epcard.locked .top img{filter:grayscale(.35) brightness(.92)}
 
 /* sign-up CTA */
 .cf-cta{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
 .cf-cta img{width:100%;max-width:400px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg);border:4px solid var(--cream);transform:rotate(-2.5deg);box-shadow:0 24px 40px -20px #000}
 .cf-cta h2{font-size:clamp(34px,5vw,60px);color:var(--cream)}
-.cf-cta p{color:#E3DDD3;font-size:18px;margin:16px 0 0;max-width:48ch}
+.cf-cta p{color:#C6CFD8;font-size:18px;margin:16px 0 0;max-width:48ch}
 
 /* mobile nav fallback + responsive */
 #cpnav.open{display:flex}
@@ -231,7 +231,7 @@
 }
 @media (max-width:560px){
   .cf-pol{width:44%}
-  main .mark-underline{white-space:normal;color:var(--orange-ink,#B44E00)}
+  main .mark-underline{white-space:normal;color:var(--orange-ink,#A64B12)}
   main .mark-underline::after{display:none}
   .cf-screen.is-teaser{aspect-ratio:1/1}
   .cf-teaser{padding:20px 16px}
@@ -262,19 +262,19 @@
 <style id="cf-rebrand">
 /* Rebrand, 14 Nov 2026: Option C header (cream, navy, gold highlight) and Logo C on the family cards */
 .cf-hero{background:var(--cream);color:var(--navy);border-bottom:6px solid var(--navy)}
-.cf-hero.cf-dots::before{background-image:radial-gradient(rgba(23,25,28,.09) 1px,transparent 1.6px)}
+.cf-hero.cf-dots::before{background-image:radial-gradient(rgba(22,31,41,.09) 1px,transparent 1.6px)}
 .cf-hero h1{color:var(--navy)}
 .cf-hero .mark-underline::after{display:none}
 .cf-hero .mark-underline{background:linear-gradient(180deg,transparent 62%,var(--gold) 62%,var(--gold) 92%,transparent 92%);padding:0 4px}
-.cf-hero .lead{color:#17191C}
+.cf-hero .lead{color:#3E4A55}
 .cf-hero .lead b{color:var(--navy)}
 .cf-hero .btn.ghost{color:var(--navy);border-color:var(--navy)}
-.cf-hero .btn.ghost:hover{color:#B44E00;border-color:var(--orange)}
+.cf-hero .btn.ghost:hover{color:#B3541A;border-color:var(--orange)}
 .cf-kicker .sticker.navy{border-color:var(--navy)!important}
-.cf-pol{background:#FFFFFF;box-shadow:0 22px 40px -20px rgba(23,25,28,.55)}
+.cf-pol{background:#FFFFFF;box-shadow:0 22px 40px -20px rgba(22,31,41,.55)}
 .cf-pol span{display:flex;align-items:center;justify-content:center;gap:7px}
 .cf-pol span::before{content:"";width:20px;height:20px;flex:none;background:url(img/cp-icon.svg) center/contain no-repeat;border-radius:5px}
-.cf-front::after{content:"";position:absolute;top:12px;left:12px;z-index:2;width:36px;height:36px;background:url(img/cp-icon.svg) center/contain no-repeat;border-radius:9px;box-shadow:0 2px 0 rgba(23,25,28,.45)}
+.cf-front::after{content:"";position:absolute;top:12px;left:12px;z-index:2;width:36px;height:36px;background:url(img/cp-icon.svg) center/contain no-repeat;border-radius:9px;box-shadow:0 2px 0 rgba(20,17,14,.45)}
 .cf-screen:has(.cf-teaser)::after{content:"";position:absolute;bottom:18px;left:20px;z-index:3;width:120px;height:45px;background:url(img/cp-logo-reversed.svg) left center/contain no-repeat;pointer-events:none}
 @media (max-width:600px){.cf-screen:has(.cf-teaser)::after{width:84px;height:32px;bottom:12px;left:12px}}
 .cf-tcard{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -297,8 +297,8 @@
 
 <header class="nav">
   <div class="wrap row">
-    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo.svg" alt="The Com'mon People" width="694" height="90"></a>
-    <nav class="links" id="cpnav" aria-label="Primary"><a href="/guides">Guides</a><a href="/dispatches">Dispatches</a><a href="/campaigns">Campaigns</a><a href="/loudspeaker">Loudspeaker</a><a href="/apprenticeships">Apprenticeships</a><a href="/commons-family" aria-current="page">The Commons</a><a href="/about">About</a><a class="cq-nav" href="/#our-tools"><img src="img/cp-mark.svg" alt="" width="15" height="18" style="display:inline-block;height:1.15em;width:auto;vertical-align:-.2em;margin-right:5px">Our Tools</a></nav>
+    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo.svg" alt="The Com'mon People" width="453" height="170"></a>
+    <nav class="links" id="cpnav" aria-label="Primary"><a href="/guides">Guides</a><a href="/dispatches">Dispatches</a><a href="/campaigns">Campaigns</a><a href="/loudspeaker">Loudspeaker</a><a href="/apprenticeships">Apprenticeships</a><a href="/commons-family" aria-current="page">The Commons</a><a href="/about">About</a><a class="cq-nav" style="color:#E2650B;font-weight:700" href="/#comquat-engines"><img src="img/comquat-mark.svg" alt="" width="15" height="18" style="display:inline-block;height:1.15em;width:auto;vertical-align:-.2em;margin-right:5px">Comquat Tools</a></nav>
     <div class="nav-actions"><a class="btn orange nav-book" href="/#subscribe">Get The Loudspeaker</a><button class="burger" id="cpburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="cpnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg></button></div>
   </div>
 </header>
@@ -309,7 +309,7 @@
 <section class="cf-hero cf-dots" aria-labelledby="cf-title">
   <div class="wrap grid">
     <div>
-      <div class="cf-kicker"><span class="sticker orange">New cartoon series</span><span class="sticker navy" style="transform:rotate(2deg);border:1.5px solid rgba(255,243,226,.3)">Every Friday</span></div>
+      <div class="cf-kicker"><span class="sticker orange">New cartoon series</span><span class="sticker navy" style="transform:rotate(2deg);border:1.5px solid rgba(236,230,216,.3)">Every Friday</span></div>
       <h1 id="cf-title">Meet the <span class="mark-underline">Commons.</span></h1>
       <p class="lead">One Hertfordshire family. Both sides of the recruitment desk. A redundant night-shift legend, a small employer, an HR lead, a ghosted graduate, a future chef, a returner, a young woman who hasn't been past the front gate since March, a college adviser who helps businesses take on apprentices, and two very loud schnauzers. <b>Every one of them is who The Com'mon People is for.</b></p>
       <div class="cta">
@@ -358,7 +358,7 @@
 <!-- ============ QUIZ ============ -->
 <section id="quiz" class="band-teal" aria-labelledby="cf-quiz-title">
   <div class="wrap">
-    <div class="head" style="margin-left:auto;margin-right:auto;text-align:center"><span class="eyebrow">Thirty-second quiz</span><h2 id="cf-quiz-title">Which Common are you?</h2><p style="color:#17191C">Three questions. No email address required. Obviously.</p></div>
+    <div class="head" style="margin-left:auto;margin-right:auto;text-align:center"><span class="eyebrow">Thirty-second quiz</span><h2 id="cf-quiz-title">Which Common are you?</h2><p style="color:#123842">Three questions. No email address required. Obviously.</p></div>
     <div class="cf-quiz" id="cf-quiz" aria-live="polite"></div>
   </div>
 </section>
@@ -392,13 +392,13 @@
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><a class="plates brand foot" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo-reversed.svg" alt="The Com'mon People" width="694" height="90" loading="lazy" decoding="async"></a><p class="fabout">A free resource centre for the people on both sides of recruitment. Built on mutual aid.</p><span class="sticker orange" style="margin-top:16px">Free, always</span></div>
+      <div><a class="plates brand foot" href="/" aria-label="The Com'mon People, home"><img src="img/cp-logo-reversed.svg" alt="The Com'mon People" width="453" height="170" loading="lazy" decoding="async"></a><p class="fabout">A free resource centre for the people on both sides of recruitment. Built on mutual aid.</p><span class="sticker orange" style="margin-top:16px">Free, always</span></div>
       <div><h2 class="fh">Guides</h2><a href="/guides">All Field Guides</a><a href="/guide-cv">The CV that gets read</a><a href="/guide-video-intro">The intro video</a><a href="/guide-interview-prep">Interview prep</a><a href="/guide-05-evp">The EVP field guide</a></div>
       <div><h2 class="fh">Read</h2><a href="/dispatches">All Dispatches</a><a href="/campaigns">Our campaigns</a><a href="/apprenticeships">Apprenticeships</a><a href="/loudspeaker">The Loudspeaker</a></div>
-      <div><h2 class="fh">Tools</h2><a href="https://comquat-talent.com/">Free tools for job seekers</a><a href="https://recruiters.the-common-people.com/">Commercial: for recruiters</a><a href="https://comquatsales.com/">Commercial: for BD teams</a><a href="/#our-tools">All our tools</a></div>
+      <div><h2 class="fh">Comquat</h2><a href="https://comquat-talent.com/">Free tools for job seekers</a><a href="https://recruiters.the-common-people.com/">For recruiters</a><a href="https://comquatsales.com/">For BD teams</a><a href="/#comquat-engines">All Comquat Engines</a></div>
       <div><h2 class="fh">About</h2><a href="/about">About us</a><a href="/commons-family">The Commons</a><a href="/sponsor">Sponsor the Loudspeaker</a><a href="/contact">Contact</a><a href="/get-the-app">Get the app</a></div>
     </div>
-    <div class="fbottom"><span>© 2026 The Com'mon People. Built on mutual aid. Free, always.</span><nav class="flegal" aria-label="Legal"><a href="/policies">Our policies</a><a href="/privacy">Privacy notice</a><a href="/privacy#cookies">Cookies</a><a href="/legal">Company information</a><a href="/ai-promise">Our AI promise</a><a href="/accessibility">Accessibility</a></nav><p class="fco">The Com'mon People is run by Comquat Ventures UK Ltd, a company registered in England and Wales, company number 17581616. Registered office: 102 Stevenage Road, Hitchin, SG4 9DQ.</p></div>
+    <div class="fbottom"><span>© 2026 The Com'mon People. Built on mutual aid. Free, always.</span><nav class="flegal" aria-label="Legal"><a href="/policies">Our policies</a><a href="/privacy">Privacy notice</a><a href="/privacy#cookies">Cookies</a><a href="/legal">Company information</a><a href="/ai-promise">Our AI promise</a><a href="/accessibility">Accessibility</a></nav><p class="fco">The Com'mon People and Comquat are run by Comquat Ventures UK Ltd, a company registered in England and Wales, company number 17581616. Registered office: 102 Stevenage Road, Hitchin, SG4 9DQ.</p></div>
   </div>
 </footer>
 
@@ -407,39 +407,39 @@
 /* Episode list and release dates live in commons-episodes.js */
 
 var FAMILY = {
-  dee:{name:"Nan Dee", role:"Redundant after 31 years", c:"#FFB547", img:"dee",
+  dee:{name:"Nan Dee", role:"Redundant after 31 years", c:"#E0B03C", img:"dee",
        q:"Thirty-one years of keeping the lights on. I think I can manage a LinkedIn profile.",
        p:"Ran the night shift at a distribution centre for 31 years. Last wrote a CV in 1994. Sharp, organised, not retiring.",
        go:["The CV that gets read","/guide-cv"]},
-  marcus:{name:"Marcus", role:"Small employer", c:"#FF8A1F", img:"marcus",
+  marcus:{name:"Marcus", role:"Small employer", c:"#D2691E", img:"marcus",
        q:"Give me a set of plans and I'm sorted. Give me a funding rulebook and I'm lost.",
        p:"Runs a five-person joinery in Hitchin and wants to take on his first apprentice. The paperwork is winning.",
        go:["Apprenticeship guidance","/apprenticeships"]},
-  priya:{name:"Priya", role:"HR lead", c:"#3E9A5F", img:"priya",
+  priya:{name:"Priya", role:"HR lead", c:"#5AA9C2", img:"priya",
        q:"Two hundred CVs, and not one of them read the advert.",
        p:"Hires for four hotels in St Albans. Knows apprenticeships could fix her pipeline. Needs the business case for her board.",
        go:["Embed apprenticeships in HR","/dispatch-embed-apprenticeships"]},
-  zara:{name:"Zara", role:"Ghosted graduate", c:"#FFF3E2", img:"zara",
+  zara:{name:"Zara", role:"Ghosted graduate", c:"#ECE6D8", img:"zara",
        q:"Rejection I can handle. Silence is just rude.",
        p:"Marketing graduate, wheelchair user, more followers than most brands. Sixty applications, a handful of replies.",
        go:["#StopGhostingJobSeekers","/dispatch-stop-ghosting"]},
-  kai:{name:"Kai", role:"Future chef", c:"#FFB547", img:"kai",
+  kai:{name:"Kai", role:"Future chef", c:"#E0B03C", img:"kai",
        q:"Give me a recipe over an essay any day.",
        p:"Year 13, dyslexic, cooks Sunday dinner for everyone. Wants a chef apprenticeship, not a lecture about uni.",
        go:["Apprenticeships, explained","/apprenticeships"]},
-  lou:{name:"Auntie Lou", role:"The returner", c:"#FF8A1F", img:"lou",
+  lou:{name:"Auntie Lou", role:"The returner", c:"#D2691E", img:"lou",
        q:"I've run festivals for thousands. It's the LinkedIn headline that scares me.",
        p:"Priya's best mate and family in every way that counts. Back after seven years raising twins with her wife, Jo.",
        go:["LinkedIn, properly","/guide-linkedin"]},
-  jamie:{name:"Jamie", role:"Behind the door", c:"#3E9A5F", img:"jamie2",
+  jamie:{name:"Jamie", role:"Behind the door", c:"#5AA9C2", img:"jamie2",
        q:"I'm not lazy. I just can't get past the front gate yet.",
        p:"Marcus's niece. Nineteen, bright, and hasn't been past the front gate since March. She wants a start. Someone has to knock first.",
        go:["#PayTheApprenticeFirstYear","/dispatch-first-year-wage"]},
-  bob:{name:"Bob", role:"The college adviser", c:"#FFB547", img:"bob",
+  bob:{name:"Bob", role:"The college adviser", c:"#E0B03C", img:"bob",
        q:"I help businesses take on apprentices. That's what I do. It's my job.",
        p:"Marcus's mate. Years in hospitality, nine in recruitment, and now at a college helping local businesses take on apprentices and do it properly. Your narrator, and a lot less sure of himself than you'd ever guess.",
        go:["Apprenticeship guidance","/apprenticeships"]},
-  bowie:{name:"Bowie & Ozzy", role:"The Loudspeakers", c:"#3E9A5F", img:"bowie-ozzy",
+  bowie:{name:"Bowie & Ozzy", role:"The Loudspeakers", c:"#5AA9C2", img:"bowie-ozzy",
        q:"Woof. Woof.",
        p:"Bowie is silver, cool and reads your CV over your shoulder. Ozzy is black and has never owned an indoor voice.",
        go:["Subscribe to The Loudspeaker","/loudspeaker"]}
@@ -470,7 +470,7 @@ function starsHTML(list){
   return '<div class="cf-stars" aria-label="Starring">' + list.slice(0,7).map(function(k){ return '<img src="'+img(FAMILY[k].img)+'" alt="'+esc(FAMILY[k].name)+'" loading="lazy" decoding="async">'; }).join("") + '</div>';
 }
 function infoHTML(ep, live){
-  return '<div class="num"><span class="pill solid" style="color:#17191C">' + (ep.label ? esc(ep.label) : 'Episode ' + String(ep.num).padStart(2,"0")) + '</span>' +
+  return '<div class="num"><span class="pill solid" style="color:#161F29">' + (ep.label ? esc(ep.label) : 'Episode ' + String(ep.num).padStart(2,"0")) + '</span>' +
          '<span class="sticker '+(live?'orange':'navy')+'" style="transform:rotate(-2deg)">'+(live?'Out now':'Premieres '+esc(niceDate(ep.date)))+'</span></div>' +
          '<h2 id="cf-ep-title">' + esc(ep.title) + '</h2><p>' + esc(ep.blurb) + '</p>' + starsHTML(ep.stars) +
          '<div class="cf-res"><h3>Free help from this episode</h3><div class="cf-chips">' +
@@ -581,9 +581,9 @@ var QUIZ = [
     ["A bit more belief in myself","bob"] ]}
 ];
 var RESULTS = {
-  zara:{line:"Talented, funny and done with being left on read. You deserve an answer, and a CV that sounds like you.", links:[["#StopGhostingJobSeekers","/dispatch-stop-ghosting"],["Interview Prep (free)","/prep-report"]]},
+  zara:{line:"Talented, funny and done with being left on read. You deserve an answer, and a CV that sounds like you.", links:[["#StopGhostingJobSeekers","/dispatch-stop-ghosting"],["Comquat Interview Prep (free)","/prep-report"]]},
   priya:{line:"Organised, fair and buried in applications. Time to build the pipeline and the business case.", links:[["Embed apprenticeships in HR","/dispatch-embed-apprenticeships"],["The EVP field guide","/guide-05-evp"]]},
-  dee:{line:"Decades of experience, zero patience for jargon. Let's get all that know-how onto one page.", links:[["The CV that gets read","/guide-cv"],["CV Rewrite (free)","https://cv.the-common-people.com"]]},
+  dee:{line:"Decades of experience, zero patience for jargon. Let's get all that know-how onto one page.", links:[["The CV that gets read","/guide-cv"],["Comquat CV Rewrite (free)","https://cv.the-common-people.com"]]},
   kai:{line:"Big heart, bigger ambitions and a route that doesn't have to be uni. Earn while you learn.", links:[["Apprenticeships, explained","/apprenticeships"],["Interview prep guide","/guide-interview-prep"]]},
   lou:{line:"You've run bigger things than this. The gap on your CV is a story, so let's tell it well.", links:[["LinkedIn, properly","/guide-linkedin"],["1:1 coaching with Neil","https://cal.com/the-common-people.com/interviewcoaching"]]},
   jamie:{line:"Bright, capable and stuck behind a door that's harder to open than it looks. Small steps count, and the help should come to you.", links:[["#PayTheApprenticeFirstYear","/dispatch-first-year-wage"],["Apprenticeships, explained","/apprenticeships"]]},
@@ -607,7 +607,7 @@ function renderQuiz(){
     box.innerHTML = '<div class="cf-result"><img src="'+img(f.img)+'" alt="'+esc(f.name)+'" loading="lazy" decoding="async"><div>' +
       '<span class="you">You are...</span><h3>'+esc(f.name)+'</h3><p>'+esc(r.line)+'</p>' +
       '<div class="cf-chips">' + r.links.map(function(l){ return '<a class="cf-chip" href="'+l[1]+'">'+esc(l[0])+'</a>'; }).join("") + '</div>' +
-      '<p style="font-size:14px">Secretly more of a Bowie or Ozzy? You just want the news. <a href="/loudspeaker" style="color:var(--orange-ink,#B44E00);text-decoration:underline">Get The Loudspeaker</a>.</p>' +
+      '<p style="font-size:14px">Secretly more of a Bowie or Ozzy? You just want the news. <a href="/loudspeaker" style="color:var(--orange-ink,#A64B12);text-decoration:underline">Get The Loudspeaker</a>.</p>' +
       '<button class="cf-again" type="button">Take it again</button></div></div>';
     box.querySelector(".cf-again").addEventListener("click", function(){ qStep=0; qScore={}; renderQuiz(); });
   }

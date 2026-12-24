@@ -57,30 +57,30 @@ We believe two good applications beat fifty, job adverts should describe the act
 
 ## Free tools and more
 
-- [Free tools for job seekers: free tools to get you hired](https://comquat-talent.com/): Beyond the Obvious, Interview Prep, CV Rewrite, the CV Builder and the pitch video, all free with one account.
-- [The Com'mon People compared with paid CV and interview tools](https://comquat-talent.com/compare): The Com'mon People's free tools side by side with LiveCareer, Resume.io, Kickresume, Big Interview and Final Round AI, with prices from each company's own page.
-- [Commercial for Recruiters compared](https://recruiters.the-common-people.com/compare): the recruiter CRM and engines side by side with Bullhorn, Firefish, Recruit CRM, Spark Hire, Hirevire, Willo, Metaview and StaffingLeads.
-- [Commercial for BD Teams compared](https://comquatsales.com/compare): the BD CRM side by side with HubSpot Sales Hub Professional, Pipedrive Growth and Capsule Growth.
+- [Comquat for Job Seekers: free tools to get you hired](https://comquat-talent.com/): Beyond the Obvious, Interview Prep, CV Rewrite, the CV Builder and the pitch video, all free with one account.
+- [Comquat compared with paid CV and interview tools](https://comquat-talent.com/compare): Comquat's free tools side by side with LiveCareer, Resume.io, Kickresume, Big Interview and Final Round AI, with prices from each company's own page.
+- [Comquat for Recruiters compared](https://recruiters.the-common-people.com/compare): the recruiter CRM and engines side by side with Bullhorn, Firefish, Recruit CRM, Spark Hire, Hirevire, Willo, Metaview and StaffingLeads.
+- [Comquat for BD Teams compared](https://comquatsales.com/compare): the BD CRM side by side with HubSpot Sales Hub Professional, Pipedrive Growth and Capsule Growth.
 - [Beyond the Obvious](https://cv.the-common-people.com/options.html): A free tool for anyone unsure what's next. It suggests real careers that may fit how you work, what you value and the life you've lived, including roles people don't often think of, then builds a CV for the ones you like.
-- [Commercial for Recruiters (coming soon)](https://comquat-talent.com/): Three apps for recruiters, coming soon: Commercial for Recruiters, the Opportunity Engine and Commercial CRM.
-- [Interview Prep](https://comquat-talent.com/interview-prep): Paste your CV and the job description. Get back a personalised interview prep report: real company research, a tailored pitch, sharp questions. Free.
-- [Sample Interview Prep Report](https://the-common-people.com/sample-report): See exactly what you get, free: a real Interview Prep report, built for a real interview, section by section.
+- [Comquat for Recruiters (coming soon)](https://comquat-talent.com/): Three apps for recruiters, coming soon: Comquat for Recruiters, the Opportunity Engine and Comquat CRM.
+- [Comquat Interview Prep](https://comquat-talent.com/interview-prep): Paste your CV and the job description. Get back a personalised interview prep report: real company research, a tailored pitch, sharp questions. Free.
+- [Sample Comquat Interview Prep Report](https://the-common-people.com/sample-report): See exactly what you get, free: a real Comquat Interview Prep report, built for a real interview, section by section.
 - [Apprenticeships: Worth Fighting For](https://the-common-people.com/apprenticeships): Why apprenticeships matter for young people leaving school and college, what holds them back, and the case for businesses doing right by them. Figures cited.
 - [The Commons | A cartoon family from The Com'mon People](https://the-common-people.com/commons-family): Meet the Commons, a Hertfordshire family on both sides of the recruitment desk. A new animated episode every Friday, plus free guides for each adventure.
 - [About](https://the-common-people.com/about): Who we are, why we started The Com'mon People and what we believe about recruitment.
 - [Sponsor The Loudspeaker](https://the-common-people.com/sponsor): Reach 1,100 LinkedIn subscribers on both sides of hiring. One clearly labelled sponsor per edition of the Loudspeaker, plus an evergreen credit on the web archive.
-- [Company information](https://the-common-people.com/legal): Who runs The Com'mon People: Comquat Ventures UK Ltd, company number 17581616, registered in England and Wales.
-- [Contact us](https://the-common-people.com/contact): How to get in touch with The Com'mon People: email, coaching bookings, sponsorship, account questions and safeguarding concerns.
+- [Company information](https://the-common-people.com/legal): Who runs The Com'mon People and Comquat: Comquat Ventures UK Ltd, company number 17581616, registered in England and Wales.
+- [Contact us](https://the-common-people.com/contact): How to get in touch with The Com'mon People and Comquat: email, coaching bookings, sponsorship, account questions and safeguarding concerns.
 
 ## Section pages and policies
 
 - [The Dispatches | The Com'mon People](https://the-common-people.com/dispatches): Opinion, data and plain-English explainers on hiring, AI and recruitment law: facts, sources, no flannel.
 - [Field Guides | The Com'mon People](https://the-common-people.com/guides): Free, practical field guides for jobseekers: CVs, video intros, LinkedIn, interview prep and the EVP field guide.
-- [Our policies | The Com'mon People](https://the-common-people.com/policies): Every policy for The Com'mon People in one place: AI, privacy, safeguarding, terms, accessibility and recruiters.
-- [Our AI promise | The Com'mon People](https://the-common-people.com/ai-promise): How The Com'mon People uses AI: you choose how much, a human checks everything before it goes anywhere, and what AI never does.
-- [Privacy & Data Notice | The Com'mon People](https://the-common-people.com/privacy): How The Com'mon People collects, uses and protects your data: newsletter signups, The Com'mon People (our Interview Prep and CV Rewrite apps), coaching and payments.
-- [Accessibility | The Com'mon People](https://the-common-people.com/accessibility): How accessible The Com'mon People is, what we know isn't right yet, and how to tell us if something doesn't work for you.
-- [Safeguarding policy | The Com'mon People](https://the-common-people.com/safeguarding-policy): How The Com'mon People keeps children and young people safe, who our safeguarding lead is, and what we do when a concern reaches us.
-- [Keeping young people's data safe | The Com'mon People](https://the-common-people.com/dpia-summary): A plain-English summary of The Com'mon People's data protection impact assessment: the risks for young people, what we do about them, and what we never collect.
-- [Terms of use: Commercial Opportunity Engine | The Com'mon People](https://the-common-people.com/opportunity-engine-terms): The terms for using the Commercial Opportunity Engine, the business development tool for recruitment agencies from Comquat Ventures UK Ltd.
+- [Our policies | The Com'mon People](https://the-common-people.com/policies): Every policy for The Com'mon People and Comquat in one place: AI, privacy, safeguarding, terms, accessibility and recruiters.
+- [Our AI promise | The Com'mon People](https://the-common-people.com/ai-promise): How Comquat uses AI: you choose how much, a human checks everything before it goes anywhere, and what AI never does.
+- [Privacy & Data Notice | The Com'mon People](https://the-common-people.com/privacy): How The Com'mon People collects, uses and protects your data: newsletter signups, Comquat (our Interview Prep and CV Rewrite apps), coaching and payments.
+- [Accessibility | The Com'mon People](https://the-common-people.com/accessibility): How accessible The Com'mon People and Comquat are, what we know isn't right yet, and how to tell us if something doesn't work for you.
+- [Safeguarding policy | The Com'mon People](https://the-common-people.com/safeguarding-policy): How Comquat keeps children and young people safe, who our safeguarding lead is, and what we do when a concern reaches us.
+- [Keeping young people's data safe | The Com'mon People](https://the-common-people.com/dpia-summary): A plain-English summary of Comquat's data protection impact assessment: the risks for young people, what we do about them, and what we never collect.
+- [Terms of use: Comquat Recruiters Opportunity Engine | The Com'mon People](https://the-common-people.com/opportunity-engine-terms): The terms for using the Comquat Recruiters Opportunity Engine, the business development tool for recruitment agencies from Comquat Ventures UK Ltd.
 - [Get the app](https://the-common-people.com/get-the-app): Put The Com'mon People on your home screen. Free, no app store, and pages you've read still open offline.

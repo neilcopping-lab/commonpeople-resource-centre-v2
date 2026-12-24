@@ -1,9 +1,9 @@
-/* The Com'mon People - "free forever" banner (Nov 2026).
+/* The Com'mon People - Comquat "free forever" banner (Nov 2026).
    Replaces the old full-screen pop-up, following the UX review of 20 Nov 2026:
    a small card in the corner (a slim strip on phones) that never covers the page,
    appears once someone has started reading (scrolled a little, or after 8 seconds),
    and stays hidden for 30 days once closed.
-   Brand colours: kumquat #FF8A1F, leaf #1F6B45, ink #17191C.
+   Comquat colours: kumquat #FF8A1F, leaf #1F6B45, ink #17191C.
    To switch it off everywhere: set CPFREE_ON to false below. */
 (function () {
   var CPFREE_ON = false;
@@ -40,9 +40,9 @@
     document.head.appendChild(st);
     var box = document.createElement("aside");
     box.id = "cpfree";
-    box.setAttribute("aria-label", "Our tools are free");
+    box.setAttribute("aria-label", "Comquat is free");
     box.innerHTML =
-      '<div class="cfb-top"><img src="/img/cp-mark.svg" alt="">Our tools are free. For everyone, every time.</div>' +
+      '<div class="cfb-top"><img src="/img/comquat-mark.svg" alt="">Comquat is free. For everyone, every time.</div>' +
       '<button class="cfb-x" type="button" aria-label="Close">&times;</button>' +
       '<div class="cfb-body"><p>Our CV Rewrite and Interview Prep tools cost nothing, and a free account gets you Beyond the Obvious, the CV Builder and the pitch video too. No card, no credits, no catch.</p>' +
       '<div class="cfb-btns"><a class="cfb-prep" href="https://prep.the-common-people.com">Interview Prep</a>' +
