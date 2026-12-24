@@ -1,3 +1,6 @@
+/recruiters https://recruiters.the-common-people.com/ 302
+/bd-teams https://recruiters.the-common-people.com/business-development 302
+/education https://recruiters.the-common-people.com/education 302
 # Old and duplicate pages, sent permanently to the page that replaced them.
 /loudspeaker_8 /loudspeaker 301
 /loudspeaker_8.html /loudspeaker 301
@@ -13,8 +16,8 @@
 /comquat-recruiters https://recruiters.the-common-people.com/ 301
 /comquat-recruiters.html https://recruiters.the-common-people.com/ 301
 # Comquat for Job Seekers lives on the Comquat site (home page since 30 Nov 2026).
-/comquat https://comquat-talent.com/ 301
-/comquat.html https://comquat-talent.com/ 301
+/comquat https://the-common-people.com/tools/ 301
+/comquat.html https://the-common-people.com/tools/ 301
 # Security contact file (RFC 9116). The host skips dot-folders, so it's served from the top level.
 /.well-known/security.txt /security.txt 200
 /img/comquat-crm-hero-800.webp /img/tcp-crm-hero-800.webp 301

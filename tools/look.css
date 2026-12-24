@@ -1,0 +1,56 @@
+/* One look (24 Dec 2026): the free tools wear the same design as the Commercial pages. White ground,
+   a centred headline with a coloured glow, one gradient word with a brush line, round buttons, a tilted
+   picture, white cards. Only the colour changes, and it is set on <body>: lk-pink (the site), lk-orange,
+   lk-purple, lk-red, lk-lime, lk-green (the tools). Load it last. */
+html body.lk{--g:linear-gradient(120deg,#FF8FB4 0%,#FF5C93 45%,#F2719B 100%);--gt:linear-gradient(100deg,#A80F4C 0%,#E0316F 100%);--glow:rgba(255,92,147,.26);--kick:#A80F4C;--gon:#2A0A18;--sh:rgba(200,40,100,.6);--tint:#FFF6F9;--ln:#F5E1E8}
+html body.lk-orange{--g:linear-gradient(120deg,#FFB547 0%,#FF8A1F 45%,#F25C54 100%);--gt:linear-gradient(100deg,#D9560B 0%,#EB5148 100%);--glow:rgba(255,165,74,.30);--kick:#B44E00;--gon:#17191C;--sh:rgba(226,101,11,.7);--tint:#FFF8EE;--ln:#F1E5D4}
+html body.lk-purple{--g:linear-gradient(120deg,#7C3AED 0%,#9333D8 45%,#B833B2 100%);--gt:linear-gradient(100deg,#6D28D9 0%,#B833B2 100%);--glow:rgba(147,51,234,.24);--kick:#6D28D9;--gon:#fff;--sh:rgba(124,58,237,.7);--tint:#FAF6FF;--ln:#E9DFF8}
+html body.lk-red{--g:linear-gradient(120deg,#CF2138 0%,#A5152A 55%,#CF2138 100%);--gt:linear-gradient(100deg,#A5152A 0%,#DE3348 100%);--glow:rgba(207,33,56,.22);--kick:#A5152A;--gon:#fff;--sh:rgba(207,33,56,.6);--tint:#FFF7F7;--ln:#F5DFE1}
+html body.lk-lime{--g:linear-gradient(120deg,#17191C,#2B2E33);--gt:linear-gradient(100deg,#17191C,#17191C);--glow:rgba(230,255,26,.42);--kick:#54584A;--gon:#E6FF1A;--sh:rgba(23,25,28,.6);--tint:#FCFDF2;--ln:#E9ECD3}
+html body.lk-green{--g:linear-gradient(120deg,#2F8A55 0%,#1F6B45 45%,#2A7B4D 100%);--gt:linear-gradient(100deg,#17573A 0%,#2F8A55 100%);--glow:rgba(62,154,95,.28);--kick:#17573A;--gon:#fff;--sh:rgba(31,107,69,.6);--tint:#F6FBF7;--ln:#DCEBE1}
+html body.lk{--grad:var(--g);--grad-text:var(--gt);--kq-d:var(--kick);--cream:var(--tint);--peel:var(--tint);--line:var(--ln);--pith:var(--ln);background:#fff}
+.lk .cqh-brand img{height:48px}
+.lk .btn.main,.lk :is(.phero,.cta) .btn:not(.line){background:var(--g)!important;color:var(--gon)!important;background-origin:border-box!important;border-color:transparent;box-shadow:0 10px 24px -10px var(--sh)}
+.lk .squig svg path{stroke:var(--sq,#1F6B45)}.lk-lime{--sq:#C9E400}.lk-green{--sq:#FF8A1F}.lk-purple,.lk-red{--sq:#FFB547}
+/* the top */
+.lk :is(.hero,.phero,.band.first){position:relative;isolation:isolate;overflow:hidden;text-align:center;background:#fff!important;color:var(--ink)!important}
+.lk :is(.hero,.phero,.band.first)::before{content:"";position:absolute;inset:-10% 0 auto;height:120%;background:radial-gradient(50% 45% at 50% 35%,var(--glow),transparent 70%);z-index:-1;pointer-events:none}
+.lk :is(.phero,.band.first)::after{content:"";position:absolute;inset:0;opacity:.7;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:56px 56px;background-position:center top;-webkit-mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent);z-index:-1;pointer-events:none}
+.lk .phero{padding:clamp(48px,7vw,90px) 0 clamp(40px,6vw,72px)}
+.lk .phero .wrap{display:block;max-width:var(--wrap)}
+.lk .phero h1{font-size:clamp(40px,6.2vw,74px);max-width:15em;margin:0 auto}
+.lk .phero .lead{margin:20px auto 0;color:#3d4046;opacity:1}.lk .phero .ctas{justify-content:center}.lk .phero .free-line{color:var(--muted);opacity:1;max-width:640px;margin-left:auto;margin-right:auto}
+.lk .phero .pill{background:none!important;color:var(--kick)!important;padding:0;font:700 15px/1.3 var(--body);letter-spacing:0;text-transform:none;margin-bottom:12px}
+.lk .phero .pic{max-width:820px;margin:clamp(36px,5vw,56px) auto 0;border-radius:24px;box-shadow:0 40px 80px -30px rgba(23,25,28,.55);transform:rotate(-1.5deg)}
+.lk .phero .pic.hand{box-shadow:none;transform:none;max-width:620px;border-radius:0}
+.lk .phero.solo{padding-bottom:clamp(28px,4vw,48px)}
+.lk .band.first .ctas{justify-content:center}
+.lk .strip{display:none}
+/* cards */
+.lk .btn.dark{background:var(--ink)}
+.lk :is(.feat,.steps>div,.eng,.tool,.setting){border:1px solid var(--ln);border-radius:22px;box-shadow:0 24px 60px -42px rgba(23,25,28,.4)}
+.lk .feat h3+p{color:var(--muted)}
+.lk .eng{background:#fff}
+.lk .cta{background:var(--g);color:var(--gon)}.lk .cta :is(h2,p){color:var(--gon)!important}.lk .cta .btn:not(.line){background:var(--ink)!important;color:#fff!important;box-shadow:none}
+.lk-lime .cta .btn:not(.line){background:#E6FF1A!important;color:#17191C!important}.lk-lime .cta h2{color:#E6FF1A!important}
+.lk .cta svg:not(.keep),.lk .cta .mk{opacity:.9}
+/* CV Rewrite's own sections, centred like the rest */
+.lk .cvx{--co:var(--kick);--cg:var(--kick);--cl:var(--ln)}
+.lk .cvx :is(h2,.cvx-lead,.cvx-note,.cvx-more>p){margin-left:auto;margin-right:auto;text-align:center}.lk .cvx-chips{justify-content:center}
+.lk .cvx :is(h2,h3){letter-spacing:-.02em}.lk .cvx:nth-of-type(odd){background-color:var(--tint)}
+.lk footer .btn.line.light{background:transparent}
+/* Carousels: one row you can swipe, scroll or step through with the arrows. Nothing moves by itself. */
+[data-car]{--per:3;--gap:20px;display:flex!important;gap:var(--gap)!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;max-width:none!important;margin-left:-8px!important;margin-right:-8px!important;padding:10px 8px 34px!important;overscroll-behavior-x:contain}
+[data-car]::-webkit-scrollbar{display:none}
+[data-car]>*{flex:0 0 calc((100% - (var(--per) - 1)*var(--gap))/var(--per))!important;min-width:0;scroll-snap-align:start;scroll-margin-left:8px;margin:0}
+[data-car="2"]{--per:2}[data-car="4"]{--per:4}[data-car="5"]{--per:5}[data-car="9"]{--per:9;--gap:12px}
+@media(max-width:1040px){[data-car]{--per:2.2!important}[data-car="5"]{--per:3.2!important}[data-car="9"]{--per:6.4!important}}
+@media(max-width:640px){[data-car]{--per:1.14!important;--gap:14px}[data-car="5"]{--per:2.1!important}[data-car="9"]{--per:3.4!important}}
+.car-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 8px;font:600 15px/1 "DM Sans",system-ui,sans-serif;color:#5B5F66}
+.car-nav[hidden]{display:none}
+.car-nav button{width:48px;height:48px;border-radius:50%;border:2px solid #17191C;background:#fff;color:#17191C;cursor:pointer;display:grid;place-items:center;padding:0;box-shadow:none}
+.car-nav button:hover:not(:disabled){background:#17191C;color:#fff}.car-nav button:disabled{opacity:.3;cursor:default}
+.car-nav span{min-width:7.5em;text-align:center}
+[data-car]:focus-visible,.car-nav button:focus-visible{outline:3px solid #1F6B45;outline-offset:3px;border-radius:24px}.car-nav button:focus-visible{border-radius:50%}
+.lk .lp-sub b{display:none}.lk .lp-sub .wrap{justify-content:safe center}.lk .lp-sub a.go{margin-left:0}
+[data-car]{flex-wrap:nowrap!important;justify-content:flex-start!important}

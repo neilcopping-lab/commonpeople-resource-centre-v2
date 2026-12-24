@@ -2,7 +2,7 @@
    Pages: fresh from the web when there's signal, a saved copy when there isn't.
    Pictures, styles and scripts: saved copy first, refreshed in the background.
    Only this site is touched. Sign-ups, Savri and our tools always go straight to the web. */
-const VERSION = "cp-app-2026-12-24-one-look-1";
+const VERSION = "cp-app-2026-12-24-one-address-1";
 const CORE = VERSION + "-core", PAGES = VERSION + "-pages", ASSETS = VERSION + "-assets";
 const CORE_FILES = ["/offline", "/cp2.css?v=20261224d", "/img/tcp-logo.svg", "/img/tcp-logo-reversed.svg", "/img/app-icon-192.png"];
 

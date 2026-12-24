@@ -1,11 +1,12 @@
 /* The moving pictures at the top of the home page (24 Dec 2026). Six short scenes, one at a time.
    There's always a pause button, it stops while you're pointing at it, reading it with a keyboard, or
-   not looking at it, and it doesn't move at all for anyone whose device asks for less motion. */
+   not looking at it. If a phone or computer asks for less motion, the pictures only fade from one to the
+   next, and pressing pause then play turns the full movement on. */
 (function () {
   "use strict";
   var h = document.querySelector(".hh"); if (!h) return;
   var s = Array.prototype.slice.call(h.querySelectorAll(".hh-s")), bar = h.querySelector(".hh-bar"), dots = h.querySelector(".hh-dots"), play = h.querySelector(".hh-play"), say = h.querySelector(".hh-say");
-  var still = matchMedia("(prefers-reduced-motion:reduce)").matches, at = 0, on = !still, hold = false, seen = true, gone = 0, T = 6500, last = 0;
+  var still = matchMedia("(prefers-reduced-motion:reduce)").matches, at = 0, on = true, hold = false, seen = true, gone = 0, T = 6500, last = 0;
   h.classList.add("js"); bar.hidden = false;
   function load(i) { s[i].querySelectorAll("[data-src]").forEach(function (m) { m.src = m.getAttribute("data-src"); m.removeAttribute("data-src"); }); }
   var btn = s.map(function (x, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", x.getAttribute("data-name") + ", picture " + (i + 1) + " of " + s.length); b.innerHTML = "<i></i>"; b.addEventListener("click", function () { go(i, true); }); dots.appendChild(b); return b; });
@@ -16,7 +17,7 @@
     if (asked) say.textContent = s[at].getAttribute("data-name");
   }
   function label() { play.setAttribute("aria-label", on ? "Pause the moving pictures" : "Play the moving pictures"); play.classList.toggle("off", !on); h.classList.toggle("paused", !on); if (on) requestAnimationFrame(function (t) { last = t; }); }
-  play.addEventListener("click", function () { on = !on; h.classList.remove("still"); label(); });
+  play.addEventListener("click", function () { on = !on; if (on) h.classList.remove("still"); label(); });
   h.querySelector(".hh-b").addEventListener("click", function () { go(at - 1, true); }); h.querySelector(".hh-n").addEventListener("click", function () { go(at + 1, true); });
   var st = h.querySelector(".hh-stage");
   st.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hold = true; }); st.addEventListener("pointerleave", function () { hold = false; });

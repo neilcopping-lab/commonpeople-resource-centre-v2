@@ -145,3 +145,8 @@ body.one:not(.cq-landing) .band-orange .btn{background:#17191C!important;color:#
 .fan5 img{top:23%;transform:translateX(calc((var(--i) - 2)*37%)) translateY(calc((var(--i) - 2)*(var(--i) - 2)*7%)) rotate(calc((var(--i) - 2)*8deg));transform-origin:50% 50%}
 .pol span{top:calc(24% + mod(var(--i),2)*9%)}.pin3 span{top:21%}
 @media(max-width:640px){.pol span{top:calc(5% + round(down,var(--i)/3)*39%)}.pin3 span{top:calc(6% + round(down,var(--i)/2)*42%)}.pin3 span:nth-child(3){left:44%}.hh-loud .big{font-size:8.4cqw}.fan5 img{top:28%}}
+
+/* Phones: the same movement as on a computer, drawn to fit the squarer frame */
+.hh.still .hh-s{transition:opacity .9s,visibility 0s .9s!important;transform:none!important}.hh.still .hh-s.on{transition:opacity .9s,visibility 0s!important}
+.hh-cv .kb,.hh-loud .kb{object-position:100% 50%}
+@media(max-width:640px){.hh-table .steam{display:block}.hh-cv .ink,.hh-loud .wave{display:block}.hh-s.on .kb{animation-duration:6s}@keyframes hh-kb{from{transform:scale(1)}to{transform:scale(1.14)}}.hh .steam path{stroke:rgba(255,255,255,.8);stroke-width:1}.hh .wave path{stroke-width:2.2}.hh .ink path{stroke-width:1.5}}
