@@ -367,7 +367,7 @@ div.art-hero{padding-left:clamp(22px,5vw,46px);padding-right:clamp(22px,5vw,46px
 .landing-banner img{display:block;width:100%;max-width:880px;height:auto;border-radius:var(--radius-lg);box-shadow:var(--shadow)}
 @media (max-width:640px){.landing-banner{padding-top:26px}}
 
-/* ===== Comquat landing pages (Nov 2026). Same template as cv.the-common-people.com.
+/* ===== tools landing pages (Nov 2026). Same template as cv.the-common-people.com.
    Interview Prep = leaf green #1F6B45, CV Rewrite = kumquat #FF8A1F. Ink #17191C, peel #FFF3E2, pith #E9DCC8, muted #5B5F66.
    Type: Bricolage Grotesque (headlines, sentence case), DM Sans (everything else). ===== */
 body.cq-landing{--navy:#17191C;--cream:#FFF3E2;--gold:#FF8A1F;--teal:#3E9A5F;--orange:#1F6B45;--ink:#17191C;--muted:#5B5F66;--tint:#FFF3E2;--line:#E9DCC8;
@@ -405,7 +405,7 @@ body.cq-landing .nav-book{background:#FF8A1F!important;color:#17191C!important}
 @media (min-width:921px) and (max-width:1180px){.nav .cq-brand .cq-feat{display:none}}
 
 /* ===== Stacked header (14 Nov 2026): logo on its own row, menu running beneath it.
-   Same layout as the Comquat CV Rewrite header. Desktop only; phones keep the burger. ===== */
+   Same layout as the CV Rewrite header. Desktop only; phones keep the burger. ===== */
 @media (min-width:921px){
   .nav .row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand brand" "links actions";align-items:center;column-gap:24px;row-gap:14px;padding:18px 0 14px}
   .nav .row>.plates,.nav .row>.cq-brand{grid-area:brand;justify-self:start;margin:0}
@@ -476,7 +476,7 @@ body.cq-landing .nav-book{background:#FF8A1F!important;color:#17191C!important}
 .consent span{min-width:0;flex:1}
 html,body{overflow-x:clip}
 /* Buttons, Nov 2026: same type as the menu, brand teal, slimmer tactile buttons.
-   Comquat landing pages keep their own button style. */
+   tools landing pages keep their own button style. */
 body:not(.cq-landing) .btn{font-family:var(--label);font-weight:600;font-size:14px;line-height:1.2;padding:10px 18px;border:2px solid transparent;border-radius:6px;background:var(--teal);color:var(--navy);box-shadow:0 3px 0 #1F6B45;transition:transform .1s ease,box-shadow .1s ease,background .1s ease}
 body:not(.cq-landing) .btn.lg{font-size:15px;padding:12px 22px}
 body:not(.cq-landing) .btn:hover{background:#55B077;transform:translateY(1px);box-shadow:0 2px 0 #1F6B45}
@@ -497,7 +497,7 @@ body:not(.cq-landing) .band-teal .btn:not(.ghost):not(.on-color){background:var(
 @media (min-width:921px) and (max-width:1120px){.nav-actions .nav-book{font-size:13px;}}
 @media (max-width:600px){body:not(.cq-landing) .nav-actions .nav-book{font-size:13px;padding:7px 12px}}
 
-/* Comquat-branded app promos (Dispatches) */
+/* tools-branded app promos (Dispatches) */
 .cp-cta.cq-cta{background:#17191C;color:#D9D4CB}
 .cq-cta .cq-cta-brand{display:inline-block;margin-bottom:16px}
 .cq-cta .cq-cta-brand img{display:block;height:32px;width:auto}
@@ -511,7 +511,7 @@ body:not(.cq-landing) .btn.cq-btn-alt:hover{background:#FFA54A;box-shadow:0 2px 
 body:not(.cq-landing) .btn.cq-btn-alt:active{box-shadow:0 0 0 #B85A08}
 .cq-nav{white-space:nowrap}
 @media (max-width:600px){.cq-ad-wrap{padding:28px 14px!important}.cq-ad-wrap>div{padding:30px 20px!important}.cq-ad-wrap h2{font-size:26px!important}}
-/* Nav spacing: room for the Comquat icons beside Interview Prep and CV Rewrite */
+/* Nav spacing: room for the tools icons beside Interview Prep and CV Rewrite */
 @media (min-width:921px) and (max-width:1400px){.nav .row>.links{gap:8px 16px}}
 @media (min-width:921px) and (max-width:1120px){.nav .row>.links{gap:8px 11px}}
 
@@ -522,7 +522,7 @@ body:not(.cq-landing) .btn.cq-btn-alt:active{box-shadow:0 0 0 #B85A08}
   .nav .row>.links{flex-wrap:wrap!important;white-space:normal!important;justify-self:start;row-gap:10px}
   .nav .row>.links a{white-space:nowrap}
 }
-/* Comquat landing pages on phones: logo and coaching button fit the screen */
+/* tools landing pages on phones: logo and coaching button fit the screen */
 @media (max-width:600px){
   body.cq-landing .nav .cq-brand .cq-feat{display:none!important}
   body.cq-landing .nav .cq-brand{margin-right:8px}
@@ -586,14 +586,14 @@ body.cq-landing .sticker.orange{color:#fff}
 .cf-face .nm span,.cf-face.cf-back p,.cf-face.cf-back q,.cf-face .go{font-size:13px}
 video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--orange-ink);outline-offset:2px}
 
-/* "Coming soon" banner across the corner of a card that isn't live yet (Comquat for Recruiters, Nov 2026). Remove the class and banner to go live. */
+/* "Coming soon" banner across the corner of a card that isn't live yet (Commercial for Recruiters, Nov 2026). Remove the class and banner to go live. */
 .card .top.soon{overflow:hidden}
 .card .soon-banner{position:absolute;z-index:4;top:22px;right:-52px;width:210px;transform:rotate(35deg);background:var(--gold);color:var(--navy);font-family:var(--label);font-weight:700;font-size:14px;text-align:center;padding:7px 0;box-shadow:0 4px 12px rgba(0,0,0,.25)}
 .card .go.soon-note{color:var(--muted)}
 /* Footer item for something not live yet: looks like the links but isn't one. */
 .fgrid .fsoon{display:block;color:#A39D94;font-size:14px;margin-bottom:9px}.fgrid .fsoon em{font-style:normal;color:var(--gold);font-size:12px}
 .fsoon-tag{color:var(--gold);font-size:13px}
-/* Introducing Comquat (home page): the four Comquat apps, with the logo and Neil's why. */
+/* Introducing tools (home page): the four tools apps, with the logo and Neil's why. */
 .cards.three{grid-template-columns:repeat(3,1fr)}
 .cq-intro{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:start;margin-bottom:42px}
 .cq-logo{display:block;height:52px;width:auto;margin:0 0 18px}
@@ -614,12 +614,12 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
 /* Footer: one link per line (pairs were running together on one line). */
 .fgrid > div > a{display:block}
 
-/* Nov 2026: the two Comquat menu items (Job Seekers, Recruiters) are longer than the three they replaced,
+/* Nov 2026: the two tools menu items (Job Seekers, Recruiters) are longer than the three they replaced,
    so the laptop menu is a touch tighter to keep it on one line. */
 @media (min-width:1121px){.nav .row>.links{gap:8px 12px;font-size:13px;}}
 
 
-/* Comquat Engines on the home page (Neil, 5 Dec 2026): what Comquat is, for each of the three audiences. */
+/* tools Engines on the home page (Neil, 5 Dec 2026): what tools is, for each of the three audiences. */
 .cqe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
 @media (max-width:900px){.cqe-grid{grid-template-columns:1fr}}
 .cqe-card{background:#fff;border-radius:18px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;border:1px solid #F1DFC6;box-shadow:0 18px 40px -30px rgba(23,25,28,.45)}
@@ -649,7 +649,7 @@ video:focus-visible,iframe:focus-visible,[tabindex]:focus-visible{outline:3px so
 
 /* =====================================================================
    ONE BRAND (24 Dec 2026). The Com'mon People, in the round, bright look
-   that began on Comquat. Bricolage Grotesque headlines in sentence case,
+   that began on our tools. Bricolage Grotesque headlines in sentence case,
    DM Sans for everything else, orange first, leaf green second.
    ===================================================================== */
 :root{--navy:#17191C;--cream:#FFF3E2;--gold:#FFB547;--teal:#3E9A5F;--orange:#FF8A1F;--red:#CF2138;--ink:#17191C;--muted:#5B5F66;

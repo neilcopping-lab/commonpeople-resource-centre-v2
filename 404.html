@@ -19,20 +19,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Com'mon People">
 <script defer src="/cp-app.js?v=20261218b"></script>
+<link rel="stylesheet" href="/cq-menu.css?v=20261224h">
+<link rel="stylesheet" href="/one.css?v=20261224h">
+<script defer src="/cq-menu.js?v=20261224h"></script>
+<script defer src="/one.js?v=20261224h"></script>
 </head>
-<body>
+<body class="one">
 <a class="skip" href="#main">Skip to main content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mega" viewBox="0 0 24 24"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h2l3.2 3.6a1 1 0 0 0 1.8-.66V6.06a1 1 0 0 0-1.8-.66L6 9H4a1 1 0 0 0-1 1Z"/><path fill="currentColor" d="M15.5 8.5c1 1 1 4 0 5l1.3 1.3c1.7-1.7 1.7-5.9 0-7.6L15.5 8.5Zm2.4-2.4c2.3 2.3 2.3 8 0 10.3l1.3 1.3c3-3 3-9.9 0-12.9l-1.3 1.3Z"/></symbol>
   <symbol id="burger" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2.2H3V6Zm0 5h18v2.2H3V11Zm0 5h18v2.2H3V16Z"/></symbol>
 </svg>
-<header class="nav">
-  <div class="wrap row">
-    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/tcp-logo.svg?v=20261224c" alt="The Com'mon People" width="453" height="170"></a>
-    <nav class="links" id="cpnav" aria-label="Primary"><a href="/guides">Guides</a><a href="/dispatches">Dispatches</a><a href="/campaigns">Campaigns</a><a href="/loudspeaker">Loudspeaker</a><a href="/apprenticeships">Apprenticeships</a><a href="/commons-family">The Commons</a><a href="/about">About</a><a class="cq-nav" href="/#our-tools">Our Tools</a></nav>
-    <div class="nav-actions"><a class="btn orange nav-book" href="/#subscribe">Get The Loudspeaker</a><button class="burger" id="cpburger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><use href="#burger"/></svg></button></div>
-  </div>
-</header>
+<header class="cqh" data-side=""><div class="cqh-in">
+<a class="cqh-brand" href="/" aria-label="The Com'mon People, home"><img src="/img/tcp-logo.svg?v=20261224c" alt="The Com'mon People" width="123" height="46"></a>
+<button class="cqh-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="cqh-menu"><span></span><span></span><span></span></button>
+<nav class="cqh-menu" id="cqh-menu" aria-label="Main">
+<div class="cqh-dd"><button type="button" aria-expanded="false">Read <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="/guides"><span class="dot" style="background:#FF8A1F"></span><span><b>Field Guides</b><small>How to get the job, step by step</small></span></a><a href="/dispatches"><span class="dot" style="background:#1F6B45"></span><span><b>Dispatches</b><small>Opinion and research, with sources</small></span></a><a href="/campaigns"><span class="dot" style="background:#CF2138"></span><span><b>Campaigns</b><small>What we're asking the industry to change</small></span></a><a href="/apprenticeships"><span class="dot" style="background:#17468F"></span><span><b>Apprenticeships</b><small>For employers and young people</small></span></a><a href="/commons-family"><span class="dot" style="background:#FFB547"></span><span><b>The Commons</b><small>The cartoon family, every episode</small></span></a></div></div>
+<a href="/loudspeaker">Loudspeaker</a>
+<div class="cqh-dd"><button type="button" aria-expanded="false">Free tools <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="https://comquat-talent.com/beyond-the-obvious.html"><span class="dot" style="background:#E6FF1A"></span><span><b>Beyond the Obvious</b><small>Not sure what's next?</small></span></a><a href="https://comquat-talent.com/cv-rewrite.html"><span class="dot" style="background:#FF8A1F"></span><span><b>CV Rewrite</b><small>Your CV, rewritten for the job</small></span></a><a href="https://comquat-talent.com/cv-builder.html"><span class="dot" style="background:#7C3AED"></span><span><b>CV Builder</b><small>One full CV, built from scratch</small></span></a><a href="https://comquat-talent.com/interview-prep.html"><span class="dot" style="background:#1F6B45"></span><span><b>Interview Prep</b><small>I've got an interview</small></span></a><a href="https://comquat-talent.com/pitch-video.html"><span class="dot" style="background:#CF2138"></span><span><b>Pitch video</b><small>Introduce yourself on video</small></span></a><hr><a href="https://comquat-talent.com/"><span class="dot" style="background:linear-gradient(120deg,#FFB547,#FF8A1F,#F25C54)"></span><span><b>All the free tools</b><small>One free account</small></span></a><a href="https://cal.com/the-common-people.com/interviewcoaching" target="_blank" rel="noopener"><span class="dot" style="background:#17191C"></span><span><b>Book a coaching call</b><small>One to one with Neil</small></span></a></div></div>
+<div class="cqh-dd"><button type="button" aria-expanded="false">Commercial <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="https://recruiters.the-common-people.com/"><span class="dot" style="background:#5B21B6"></span><span><b>For recruiters</b><small>One CRM, with engines built in</small></span></a><a href="https://comquatsales.com/"><span class="dot" style="background:#17468F"></span><span><b>For BD teams</b><small>Know them before you call</small></span></a><a href="https://comquatsales.com/education"><span class="dot" style="background:#1F4D2E"></span><span><b>For education <span class="cqh-soon">Soon</span></b><small>For colleges and training providers</small></span></a></div></div>
+<a href="/about">About</a>
+<a class="cqh-signin" href="/#subscribe">Get The Loudspeaker</a>
+</nav></div></header>
 <main id="main">
 <section class="hero-c nophoto" style="min-height:60vh;display:flex;align-items:center">
   <div class="wrap" style="text-align:center;max-width:680px">

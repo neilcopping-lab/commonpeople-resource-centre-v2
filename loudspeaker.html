@@ -93,8 +93,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Com'mon People">
 <script defer src="/cp-app.js?v=20261218b"></script>
+<link rel="stylesheet" href="/cq-menu.css?v=20261224h">
+<link rel="stylesheet" href="/one.css?v=20261224h">
+<script defer src="/cq-menu.js?v=20261224h"></script>
+<script defer src="/one.js?v=20261224h"></script>
 </head>
-<body>
+<body class="one">
 <a class="skip" href="#main">Skip to main content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mega" viewBox="0 0 24 24"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h2l3.2 3.6a1 1 0 0 0 1.8-.66V6.06a1 1 0 0 0-1.8-.66L6 9H4a1 1 0 0 0-1 1Z"/><path fill="currentColor" d="M15.5 8.5c1 1 1 4 0 5l1.3 1.3c1.7-1.7 1.7-5.9 0-7.6L15.5 8.5Zm2.4-2.4c2.3 2.3 2.3 8 0 10.3l1.3 1.3c3-3 3-9.9 0-12.9l-1.3 1.3Z"/></symbol>
@@ -102,16 +106,17 @@
   <symbol id="burger" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2.2H3V6Zm0 5h18v2.2H3V11Zm0 5h18v2.2H3V16Z"/></symbol>
 </svg>
 
-<header class="nav">
-  <div class="wrap row">
-    <a class="plates brand" href="/" aria-label="The Com'mon People, home"><img src="img/tcp-logo.svg?v=20261224c" alt="The Com'mon People" width="453" height="170"></a>
-    <nav class="links" id="cpnav" aria-label="Primary">
-      <a href="/guides">Guides</a><a href="/dispatches">Dispatches</a><a href="/campaigns">Campaigns</a><a href="/loudspeaker" aria-current="page">Loudspeaker</a>
-      <a href="/apprenticeships">Apprenticeships</a><a href="/commons-family">The Commons</a><a href="/about">About</a><a class="cq-nav" href="/#our-tools">Our Tools</a>
-    </nav>
-    <div class="nav-actions"><a class="btn orange nav-book" href="/#subscribe">Get The Loudspeaker</a><button class="burger" id="cpburger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><use href="#burger"/></svg></button></div>
-  </div>
-</header>
+<header class="cqh" data-side=""><div class="cqh-in">
+<a class="cqh-brand" href="/" aria-label="The Com'mon People, home"><img src="/img/tcp-logo.svg?v=20261224c" alt="The Com'mon People" width="123" height="46"></a>
+<button class="cqh-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="cqh-menu"><span></span><span></span><span></span></button>
+<nav class="cqh-menu" id="cqh-menu" aria-label="Main">
+<div class="cqh-dd"><button type="button" aria-expanded="false">Read <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="/guides"><span class="dot" style="background:#FF8A1F"></span><span><b>Field Guides</b><small>How to get the job, step by step</small></span></a><a href="/dispatches"><span class="dot" style="background:#1F6B45"></span><span><b>Dispatches</b><small>Opinion and research, with sources</small></span></a><a href="/campaigns"><span class="dot" style="background:#CF2138"></span><span><b>Campaigns</b><small>What we're asking the industry to change</small></span></a><a href="/apprenticeships"><span class="dot" style="background:#17468F"></span><span><b>Apprenticeships</b><small>For employers and young people</small></span></a><a href="/commons-family"><span class="dot" style="background:#FFB547"></span><span><b>The Commons</b><small>The cartoon family, every episode</small></span></a></div></div>
+<a href="/loudspeaker" aria-current="page">Loudspeaker</a>
+<div class="cqh-dd"><button type="button" aria-expanded="false">Free tools <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="https://comquat-talent.com/beyond-the-obvious.html"><span class="dot" style="background:#E6FF1A"></span><span><b>Beyond the Obvious</b><small>Not sure what's next?</small></span></a><a href="https://comquat-talent.com/cv-rewrite.html"><span class="dot" style="background:#FF8A1F"></span><span><b>CV Rewrite</b><small>Your CV, rewritten for the job</small></span></a><a href="https://comquat-talent.com/cv-builder.html"><span class="dot" style="background:#7C3AED"></span><span><b>CV Builder</b><small>One full CV, built from scratch</small></span></a><a href="https://comquat-talent.com/interview-prep.html"><span class="dot" style="background:#1F6B45"></span><span><b>Interview Prep</b><small>I've got an interview</small></span></a><a href="https://comquat-talent.com/pitch-video.html"><span class="dot" style="background:#CF2138"></span><span><b>Pitch video</b><small>Introduce yourself on video</small></span></a><hr><a href="https://comquat-talent.com/"><span class="dot" style="background:linear-gradient(120deg,#FFB547,#FF8A1F,#F25C54)"></span><span><b>All the free tools</b><small>One free account</small></span></a><a href="https://cal.com/the-common-people.com/interviewcoaching" target="_blank" rel="noopener"><span class="dot" style="background:#17191C"></span><span><b>Book a coaching call</b><small>One to one with Neil</small></span></a></div></div>
+<div class="cqh-dd"><button type="button" aria-expanded="false">Commercial <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><div class="cqh-panel"><a href="https://recruiters.the-common-people.com/"><span class="dot" style="background:#5B21B6"></span><span><b>For recruiters</b><small>One CRM, with engines built in</small></span></a><a href="https://comquatsales.com/"><span class="dot" style="background:#17468F"></span><span><b>For BD teams</b><small>Know them before you call</small></span></a><a href="https://comquatsales.com/education"><span class="dot" style="background:#1F4D2E"></span><span><b>For education <span class="cqh-soon">Soon</span></b><small>For colleges and training providers</small></span></a></div></div>
+<a href="/about">About</a>
+<a class="cqh-signin" href="/#subscribe">Get The Loudspeaker</a>
+</nav></div></header>
 <main id="main">
 
 <section class="hero-c">
@@ -128,7 +133,7 @@
 
 <section class="band-tint tight">
   <div class="wrap">
-    <div class="cards">
+    <div class="cards" data-car="3" aria-label="Every edition">
       <article class="card"><div class="in"><span class="eyebrow">What it is</span><h3 aria-level="2">The monthly roundup</h3><p>The UK HR and recruitment stories Neil Copping thinks matter most, with an editor's view at the end.</p></div></article>
       <article class="card"><div class="in"><span class="eyebrow">What it isn't</span><h3 aria-level="2">Not a puff parade</h3><p>Not a press-release aggregator, a puff-piece parade, or a photo of someone laughing at a laptop.</p></div></article>
       <article class="card"><div class="in"><span class="eyebrow">When</span><h3 aria-level="2">Last Friday, monthly</h3><p>Published on LinkedIn on the last Friday of the month, with a full web edition here.</p></div></article>
@@ -139,7 +144,7 @@
 <section>
   <div class="wrap">
     <div class="head"><span class="eyebrow">The archive</span><h2>Every edition, in full.</h2></div>
-    <div class="cards">
+    <div class="cards" data-car="3" aria-label="Every edition">
       <article class="card"><a class="top art gold poster lockup" style="background-image:url('img/loudspeaker-ed01-hero.jpg?v=20261224c');background-image:image-set(url('img/loudspeaker-ed01-hero.webp?v=20261224c') type('image/webp'),url('img/loudspeaker-ed01-hero.jpg?v=20261224c') type('image/jpeg'));background-position:left center" href="/loudspeaker-edition-01" aria-label="The May Edition"><svg class="ico" viewBox="0 0 24 24"><use href="#mega"/></svg></a><div class="in"><span class="card tag" style="color:var(--muted)">Edition 01 · May 2026 · Neil Copping</span><h3>The May Edition</h3><p>World Cup absence policies, a job on the Orkney Islands, Center Parcs' 30% benefit engagement, 8 million mental-health sick days, flexible-working refusals up 109% and the disability employment gap.</p><div class="foot"><span class="tag">Six stories</span><a class="go" href="/loudspeaker-edition-01">Read it →</a></div></div></article>
       <article class="card"><a class="top art teal poster lockup" style="background-image:url('img/loudspeaker-ed02-hero.jpg?v=20261224c');background-image:image-set(url('img/loudspeaker-ed02-hero.webp?v=20261224c') type('image/webp'),url('img/loudspeaker-ed02-hero.jpg?v=20261224c') type('image/jpeg'));background-position:left center" href="/loudspeaker-edition-02" aria-label="The July Edition"><svg class="ico" viewBox="0 0 24 24"><use href="#mega"/></svg></a><div class="in"><span class="card tag" style="color:var(--muted)">Edition 02 · July 2026 · Neil Copping</span><h3>The July Edition</h3><p>The Employment Rights Act moves from theory to payroll, the apprenticeship levy squeeze arrives on 1 August, ghosting gets worse in both directions, and the World Cup sickie verdict is in.</p><div class="foot"><span class="tag">Six stories</span><a class="go" href="/loudspeaker-edition-02">Read it →</a></div></div></article>
       <article class="card"><a class="top art navy poster lockup" style="background-image:url('img/loudspeaker-ed03-hero.jpg?v=20261224c');background-image:image-set(url('img/loudspeaker-ed03-hero.webp?v=20261224c') type('image/webp'),url('img/loudspeaker-ed03-hero.jpg?v=20261224c') type('image/jpeg'));background-position:left center" href="/loudspeaker-edition-03" aria-label="The August Edition"><svg class="ico" viewBox="0 0 24 24"><use href="#mega"/></svg></a><div class="in"><span class="card tag" style="color:var(--muted)">Edition 03 · August 2026 · Neil Copping</span><h3>The August Edition</h3><p>Gen Z staff using AI in secret, degree apprenticeships now harder to win than some degrees, the 45-month hiring slump ending, grandparental leave, quiet parenting, and the launch of the Stop Ghosting Job Seekers campaign.</p><div class="foot"><span class="tag">8 stories + 1 campaign</span><a class="go" href="/loudspeaker-edition-03">Read it →</a></div></div></article>
