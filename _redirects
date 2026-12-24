@@ -58,3 +58,6 @@
 /TRY4FREE_fixed.mp4 /video/TRY4FREE_fixed.mp4 301
 /about-us-overview.mp4 /video/about-us-overview.mp4 301
 /home-hero-plate.png /img/home-hero-plate.png 301
+# LinkedIn guide removed 24 Dec 2026 (Neil: not going ahead).
+/guide-linkedin /guides 301
+/guide-linkedin.html /guides 301
