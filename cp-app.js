@@ -51,7 +51,7 @@
     ".cp-tabbar a,.cp-tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0 4px;background:none;border:0;color:#5B6672;text-decoration:none;font:600 10.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.03em;cursor:pointer;min-width:0;white-space:nowrap;-webkit-tap-highlight-color:transparent}" +
     ".cp-tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}" +
     ".cp-tabbar .more svg{fill:currentColor;stroke:none}" +
-    ".cp-tabbar [aria-current=page]{color:#FF8A1F}" +
+    ".cp-tabbar [aria-current=page]{color:#FF6A00}" +
     ".cp-tabbar [aria-current=page] svg{stroke-width:2.3}" +
     ".cp-tabbar a:active,.cp-tabbar button:active{transform:scale(.92)}" +
     "html.cp-in-app body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}" +
@@ -63,7 +63,7 @@
     ".cp-sheet .grab{width:44px;height:5px;border-radius:3px;background:#C9C1AE;margin:0 auto 14px}" +
     ".cp-sheet a{display:flex;justify-content:space-between;align-items:center;padding:15px 4px;border-bottom:1px solid #DCD4C2;color:#17191C;text-decoration:none;font:700 19px/1.2 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:.02em;}" +
     ".cp-sheet a:last-child{border-bottom:0}.cp-sheet a span{color:#2E798C;font:600 12px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.08em}" +
-    ".cp-sheet a.cq{color:#FF8A1F}";
+    ".cp-sheet a.cq{color:#FF6A00}";
   document.head.appendChild(css);
 
   function build() {

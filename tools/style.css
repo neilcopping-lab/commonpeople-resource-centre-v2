@@ -7,10 +7,10 @@ TYPE   Bricolage Grotesque 800 headlines, DM Sans body.
 LAYOUT 1200px content, full-width bands, cards with rounded 24px corners, pill buttons.
 */
 :root{color-scheme:light;
- --kq:#FF8A1F;--kq-d:#E2650B;--sun:#FFB547;--coral:#F25C54;--leaf:#1F6B45;--leaf-l:#3E9A5F;
+ --kq:#FF6A00;--kq-d:#E2650B;--sun:#FFB547;--coral:#F25C54;--leaf:#1F6B45;--leaf-l:#3E9A5F;
  --ink:#17191C;--muted:#5B5F66;--peel:#FFF3E2;--pith:#E9DCC8;--cream:#FFF8EE;--line:#ECE4D8;
  --plum-d:#2E1534;--plum:#5A2350;--plum-l:#8A2E5C;
- --grad:linear-gradient(120deg,#FFB547 0%,#FF8A1F 45%,#F25C54 100%);
+ --grad:linear-gradient(120deg,#FFB547 0%,#FF6A00 45%,#F25C54 100%);
  --grad-text:linear-gradient(100deg,#E2650B 0%,#F25C54 100%);
  --plumgrad:linear-gradient(120deg,#2E1534 0%,#5A2350 55%,#8A2E5C 100%);
  --display:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;
@@ -287,7 +287,7 @@ p{margin:0 0 14px}
 
 /* footer */
 footer{background:var(--ink);color:#d9d4cc;padding:clamp(56px,7vw,84px) 0 30px;margin-top:clamp(56px,8vw,104px);position:relative;overflow:hidden}
-footer::after{content:"";position:absolute;left:50%;bottom:-180px;width:900px;height:300px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,138,31,.35),transparent);pointer-events:none}
+footer::after{content:"";position:absolute;left:50%;bottom:-180px;width:900px;height:300px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,106,0,.35),transparent);pointer-events:none}
 footer a{color:#fff;text-decoration:none}footer a:hover{color:var(--sun)}
 .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
 .fg h4{font:700 15px var(--body);color:var(--sun);margin:0 0 14px}
