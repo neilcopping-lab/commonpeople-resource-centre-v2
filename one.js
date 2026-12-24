@@ -15,6 +15,7 @@
     function size() { var i = items(); return i.length > 1 ? i[1].offsetLeft - i[0].offsetLeft : c.clientWidth; }
     function fits(w) { var i = items(); return i.length ? Math.floor((c.clientWidth - 16 + w - i[0].offsetWidth) / w + .05) : 1; }
     function show() {
+      fit();
       var i = items(), w = size(), over = c.scrollWidth - c.clientWidth > 24;
       nav.hidden = !over; if (over) c.tabIndex = 0; else c.removeAttribute("tabindex");
       if (!over || !w) return;
@@ -22,6 +23,13 @@
       if (end) first = i.length - per + 1;
       var s = (per > 1 ? first + " to " + Math.min(i.length, first + per - 1) : first) + " of " + i.length; if (t.textContent !== s) t.textContent = s;
       b.disabled = c.scrollLeft < 8; f.disabled = end;
+    }
+    /* data-fit rows: on a phone the row is only as tall as the card on show, so short cards have no empty space. */
+    function fit() {
+      if (!c.hasAttribute("data-fit")) return;
+      var i = items(), w = size(), h = "";
+      if (innerWidth <= 640 && i.length && w) { var k = i[Math.max(0, Math.min(i.length - 1, Math.round(c.scrollLeft / w)))]; h = (k.offsetHeight + 44) + "px"; }
+      if (c.style.height !== h) c.style.height = h;
     }
     function go(d) { var w = size(), per = Math.max(1, fits(w)); c.scrollBy({ left: d * w * per, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }
     b.addEventListener("click", function () { go(-1); }); f.addEventListener("click", function () { go(1); });
