@@ -6,8 +6,8 @@
   var CSS = [
     '.cp-burger{display:none;flex-direction:column;justify-content:center;gap:5px;',
       'width:46px;height:46px;padding:9px;margin-left:auto;background:transparent;',
-      'border:2px solid #e0b03c;border-radius:8px;cursor:pointer;flex:none;}',
-    '.cp-burger span{display:block;height:3px;width:100%;background:#e0b03c;border-radius:3px;',
+      'border:2px solid #FFB547;border-radius:8px;cursor:pointer;flex:none;}',
+    '.cp-burger span{display:block;height:3px;width:100%;background:#FFB547;border-radius:3px;',
       'transition:transform .25s ease,opacity .2s ease;}',
     '.cp-nav-open .cp-burger span:nth-child(1){transform:translateY(8px) rotate(45deg);}',
     '.cp-nav-open .cp-burger span:nth-child(2){opacity:0;}',
@@ -25,12 +25,12 @@
       '.cp-mnav-panel > *{display:flex!important;flex-direction:column!important;',
         'align-items:stretch!important;gap:0!important;width:100%!important;padding:0!important;margin:0!important;}',
       '.cp-mnav-panel a{display:block!important;width:100%!important;box-sizing:border-box;',
-        'padding:15px 4px!important;border-bottom:1px solid rgba(236,230,216,.14);',
+        'padding:15px 4px!important;border-bottom:1px solid rgba(255,243,226,.14);',
         'font-size:16px!important;text-align:left;}',
       '.cp-mnav-panel a img{vertical-align:middle;margin-right:8px;}',
       /* neutralise the gold "Explore Resources" button so it reads as a row */
-      '.cp-mnav-panel a[style*="background:#e0b03c"],.cp-mnav-panel a[style*="background:#E0B03C"]{',
-        'background:transparent!important;color:#e0b03c!important;padding:15px 4px!important;letter-spacing:.06em;}',
+      '.cp-mnav-panel a[style*="background:#FFB547"],.cp-mnav-panel a[style*="background:#FFB547"]{',
+        'background:transparent!important;color:#FFB547!important;padding:15px 4px!important;letter-spacing:.06em;}',
       '.cp-mnav-panel > *:last-child a:last-child{border-bottom:0;}',
     '}'
   ].join('');
@@ -45,7 +45,7 @@
   function build() {
     // Structure A: CV app  -> <nav class="nav">   Structure B: main site nav bar
     var bar = document.querySelector('nav.nav') ||
-              document.querySelector('div[style*="border-bottom:3px solid #ece6d8"]');
+              document.querySelector('div[style*="border-bottom:3px solid #FFF3E2"]');
     if (!bar || bar.dataset.cpMob) return;
     bar.dataset.cpMob = '1';
 

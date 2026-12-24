@@ -6,7 +6,7 @@
   "start_url": "/?source=app",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ECE6D8",
+  "background_color": "#FFF3E2",
   "theme_color": "#FFFFFF",
   "lang": "en-GB",
   "dir": "ltr",
