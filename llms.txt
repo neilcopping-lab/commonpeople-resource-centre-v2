@@ -1,6 +1,6 @@
 # The Com'mon People
 
-> A free resource centre for people on both sides of recruitment: candidates, and the HR, marketing, finance, events and operations people who hire them. Founded and edited by Neil Copping (https://www.linkedin.com/in/neil-copping/), run by Comquat Ventures UK Ltd. Every guide is free to read and share, and every figure is sourced.
+> A free resource centre for people on both sides of recruitment: candidates, and the HR, marketing, finance, events and operations people who hire them. Founded and edited by Neil Copping (https://www.linkedin.com/in/neil-copping/), who runs it as a sole trader. Every guide is free to read and share, and every figure is sourced.
 
 We believe two good applications beat fifty, job adverts should describe the actual work, and apprenticeships and young people are a big part of the answer to the UK skills gap.
 
@@ -68,7 +68,7 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [The Commons | A cartoon family from The Com'mon People](https://the-common-people.com/commons-family): Meet the Commons, a Hertfordshire family on both sides of the recruitment desk. Animated episodes, each with a free guide to go with it. New episodes coming soon.
 - [About](https://the-common-people.com/about): Who we are, why we started The Com'mon People and what we believe about recruitment.
 - [Sponsor The Loudspeaker](https://the-common-people.com/sponsor): Reach 1,200 LinkedIn subscribers on both sides of hiring. One clearly labelled sponsor per edition of the Loudspeaker, plus an evergreen credit on the web archive.
-- [Company information](https://the-common-people.com/legal): Who runs The Com'mon People: Comquat Ventures UK Ltd, company number 17581616, registered in England and Wales.
+- [Business information](https://the-common-people.com/legal): Who runs The Com'mon People: Neil Copping, a sole trader based in Hitchin, Hertfordshire.
 - [Contact us](https://the-common-people.com/contact): How to get in touch with The Com'mon People: email, coaching bookings, sponsorship, account questions and safeguarding concerns.
 
 ## Section pages and policies
@@ -81,5 +81,5 @@ We believe two good applications beat fifty, job adverts should describe the act
 - [Accessibility | The Com'mon People](https://the-common-people.com/accessibility): How accessible The Com'mon People is, what we know isn't right yet, and how to tell us if something doesn't work for you.
 - [Safeguarding policy | The Com'mon People](https://the-common-people.com/safeguarding-policy): How The Com'mon People keeps children and young people safe, who our safeguarding lead is, and what we do when a concern reaches us.
 - [Keeping young people's data safe | The Com'mon People](https://the-common-people.com/dpia-summary): A plain-English summary of The Com'mon People's data protection impact assessment: the risks for young people, what we do about them, and what we never collect.
-- [Terms of use: Commercial Opportunity Engine | The Com'mon People](https://the-common-people.com/opportunity-engine-terms): The terms for using the Commercial Opportunity Engine, the business development tool for recruitment agencies from Comquat Ventures UK Ltd.
+- [Terms of use: Commercial Opportunity Engine | The Com'mon People](https://the-common-people.com/opportunity-engine-terms): The terms for using the Commercial Opportunity Engine, the business development tool for recruitment agencies from The Com'mon People.
 - [Get the app](https://the-common-people.com/get-the-app): Put The Com'mon People on your home screen. Free, no app store, and pages you've read still open offline.
