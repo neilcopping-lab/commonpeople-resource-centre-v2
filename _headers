@@ -22,3 +22,12 @@
 /manifest.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: no-cache
+
+# Wanted Nice People app (Dec 2026)
+/nice/sw.js
+  Cache-Control: no-cache
+/nice/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
+/nice/friday-reminder.ics
+  Content-Type: text/calendar; charset=utf-8

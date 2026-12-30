@@ -1,0 +1,22 @@
+{
+  "name": "Wanted Nice People",
+  "short_name": "Nice People",
+  "description": "Make your promises, get ideas, keep a record and earn your badges. Free, no sign-up.",
+  "id": "/nice/",
+  "start_url": "/nice/",
+  "scope": "/nice/",
+  "display": "standalone",
+  "background_color": "#FFF3E2",
+  "theme_color": "#FF6A00",
+  "lang": "en-GB",
+  "categories": ["lifestyle", "social"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Give me an idea", "url": "/nice/#ideas" },
+    { "name": "My badges", "url": "/nice/#badges" }
+  ]
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wanted Nice People, the app | The Com'mon People</title>
+<meta name="description" content="Make your promises, get ideas for small kind things, keep a record and earn pin badges. Free, no sign-up, and everything stays on your phone.">
+<link rel="canonical" href="https://the-common-people.com/nice/">
+<meta property="og:title" content="Wanted Nice People, the app">
+<meta property="og:description" content="Make your promises, get ideas, keep a record and earn your badges. Free, no sign-up.">
+<meta property="og:image" content="https://the-common-people.com/img/campaign-wanted-nice-people-hero.jpg">
+<meta property="og:url" content="https://the-common-people.com/nice/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF6A00">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nice People">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<noscript><p style="padding:24px">This app needs JavaScript switched on.</p></noscript>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="App" hidden>
+<button data-go="today"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg>This week</button>
+<button data-go="ideas"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6h5.4c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg>Ideas</button>
+<button data-go="badges"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="6"/><path d="M8.5 14.5 7 21.5l5-2.6 5 2.6-1.5-7"/></svg>Badges</button>
+<button data-go="record"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>Record</button>
+<button data-go="more"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+</nav>
+<dialog id="sheet" aria-labelledby="sheet-h"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="ideas.js"></script>
+<script src="card.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
